@@ -1,24 +1,57 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
 	<script type="text/javascript">
 			</script>
 	<meta http-equiv="content-type" content="text/html; charset=utf-8" />
-	<title><?php echo htmlspecialchars((isset($seoTitle) && $seoTitle !== "") ? $seoTitle : "Contacts"); ?></title>
+	<title><?php echo htmlspecialchars((isset($seoTitle) && $seoTitle !== "") ? $seoTitle : "Contacto | TYR Automation - Cotice su Proyecto de Automatización"); ?></title>
 	<base href="{{base_url}}" />
 	<?php echo isset($sitemapUrls) ? (generateCanonicalUrl($sitemapUrls)."\n") : ""; ?>	
 	
-						<meta name="viewport" content="width=device-width, initial-scale=1" />
-					<meta name="description" content="<?php echo htmlspecialchars((isset($seoDescription) && $seoDescription !== "") ? $seoDescription : "Contacts"); ?>" />
-			<meta name="keywords" content="<?php echo htmlspecialchars((isset($seoKeywords) && $seoKeywords !== "") ? $seoKeywords : "Contacts"); ?>" />
-			
+			<meta name="viewport" content="width=device-width, initial-scale=1" />
+			<meta name="description" content="<?php echo htmlspecialchars((isset($seoDescription) && $seoDescription !== "") ? $seoDescription : "Contacte a TYR Automation para cotizar su proyecto de automatización industrial, tableros PLC, programación HMI/SCADA. Cuautitlán Izcalli, Estado de México, México."); ?>" />
+		<meta name="keywords" content="<?php echo htmlspecialchars((isset($seoKeywords) && $seoKeywords !== "") ? $seoKeywords : "contacto TYR Automation, cotizar automatización industrial, fabricante tableros PLC México, proveedor sistemas control Estado de México"); ?>" />
+		
 	<!-- Facebook Open Graph -->
-		<meta property="og:title" content="<?php echo htmlspecialchars((isset($seoTitle) && $seoTitle !== "") ? $seoTitle : "Contacts"); ?>" />
-			<meta property="og:description" content="<?php echo htmlspecialchars((isset($seoDescription) && $seoDescription !== "") ? $seoDescription : "Contacts"); ?>" />
+		<meta property="og:title" content="<?php echo htmlspecialchars((isset($seoTitle) && $seoTitle !== "") ? $seoTitle : "Contacto | TYR Automation - Cotice su Proyecto de Automatización"); ?>" />
+			<meta property="og:description" content="<?php echo htmlspecialchars((isset($seoDescription) && $seoDescription !== "") ? $seoDescription : "Contacte a TYR Automation para cotizar su proyecto de automatización industrial, tableros PLC, programación HMI/SCADA. Cuautitlán Izcalli, Estado de México, México."); ?>" />
 			<meta property="og:image" content="<?php echo htmlspecialchars((isset($seoImage) && $seoImage !== "") ? "{{base_url}}".$seoImage : ""); ?>" />
-			<meta property="og:type" content="article" />
+			<meta property="og:type" content="website" />
 			<meta property="og:url" content="__wb_curr_url__" />
+			<meta property="og:site_name" content="TYR Automation" />
+			<meta property="og:locale" content="es_MX" />
 		<!-- Facebook Open Graph end -->
+
+	<!-- Twitter Cards -->
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:title" content="<?php echo htmlspecialchars((isset($seoTitle) && $seoTitle !== "") ? $seoTitle : "Contacto | TYR Automation - Cotice su Proyecto de Automatización"); ?>" />
+	<meta name="twitter:description" content="<?php echo htmlspecialchars((isset($seoDescription) && $seoDescription !== "") ? $seoDescription : "Contacte a TYR Automation para cotizar su proyecto de automatización industrial."); ?>" />
+	<meta name="twitter:image" content="<?php echo htmlspecialchars((isset($seoImage) && $seoImage !== "") ? "{{base_url}}".$seoImage : ""); ?>" />
+	<!-- Twitter Cards end -->
+
+	<!-- Schema.org JSON-LD -->
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "ContactPage",
+		"name": "Contacto | TYR Automation",
+		"description": "Contacte a TYR Automation para cotizar su proyecto de automatización industrial.",
+		"url": "https://tyrautomation.com/Contacts/",
+		"mainEntity": {
+			"@type": "IndustrialBusiness",
+			"name": "TYR Automation",
+			"url": "https://tyrautomation.com",
+			"email": "racevedocontrol@gmail.com",
+			"address": {
+				"@type": "PostalAddress",
+				"addressLocality": "Cuautitlán Izcalli",
+				"addressRegion": "Estado de México",
+				"addressCountry": "MX"
+			}
+		}
+	}
+	</script>
+	<!-- Schema.org end -->
 
 		<meta name="generator" content="Website Builder" />
 			<script src="js/common-bundle.js?ts=20260425012818" type="text/javascript"></script>
@@ -26,6 +59,7 @@
 	<link href="css/common-bundle.css?ts=20260425012818" rel="stylesheet" type="text/css" />
 	<link href="https://fonts.googleapis.com/css?family=Inter:400,700&amp;subset=cyrillic,cyrillic-ext,greek,greek-ext,latin,latin-ext,vietnamese" rel="stylesheet" type="text/css" />
 	<link href="https://fonts.googleapis.com/css?family=Amaranth:400&amp;subset=latin" rel="stylesheet" type="text/css" />
+	<link href="https://fonts.googleapis.com/css?family=Roboto:100,100i,300,300i,400,400i,500,500i,700,700i,900,900i&amp;subset=cyrillic,cyrillic-ext,greek,greek-ext,latin,latin-ext,vietnamese" rel="stylesheet" type="text/css" />
 	<link href="css/a188dda3a4f802fb4bd7a40b8ed9ac92-bundle.css?ts=20260425012818" rel="stylesheet" type="text/css" id="wb-page-stylesheet" />
 	<ga-code/><link rel="apple-touch-icon" type="image/png" sizes="120x120" href="gallery/favicons/favicon-120x120.png"><link rel="icon" type="image/png" sizes="120x120" href="gallery/favicons/favicon-120x120.png"><link rel="apple-touch-icon" type="image/png" sizes="152x152" href="gallery/favicons/favicon-152x152.png"><link rel="icon" type="image/png" sizes="152x152" href="gallery/favicons/favicon-152x152.png"><link rel="apple-touch-icon" type="image/png" sizes="180x180" href="gallery/favicons/favicon-180x180.png"><link rel="icon" type="image/png" sizes="180x180" href="gallery/favicons/favicon-180x180.png"><link rel="icon" type="image/png" sizes="192x192" href="gallery/favicons/favicon-192x192.png"><link rel="apple-touch-icon" type="image/png" sizes="60x60" href="gallery/favicons/favicon-60x60.png"><link rel="icon" type="image/png" sizes="60x60" href="gallery/favicons/favicon-60x60.png"><link rel="apple-touch-icon" type="image/png" sizes="76x76" href="gallery/favicons/favicon-76x76.png"><link rel="icon" type="image/png" sizes="76x76" href="gallery/favicons/favicon-76x76.png"><link rel="icon" type="image/png" href="gallery/favicons/favicon.png">
 	<script type="text/javascript">
@@ -47,15 +81,15 @@
 			var data = {
 				event: "wb_contact_form_sent",
 				data: {
-					state: "<?php echo str_replace('"', '\"', $wb_form_send_state); ?>",
+					state: "<?php echo str_replace('"', '\\"', $wb_form_send_state); ?>",
 					type: "<?php echo $wb_form_send_success ? "success" : "danger"; ?>"
 				}
 			};
-			window.parent.postMessage(data, "<?php echo str_replace('"', '\"', popSessionOrGlobalVar("wb_target_origin")); ?>");
+			window.parent.postMessage(data, "<?php echo str_replace('"', '\\"', popSessionOrGlobalVar("wb_target_origin")); ?>");
 		}
 	<?php $wb_form_send_success = false; $wb_form_send_state = null; $wb_form_popup_mode = false; ?>
 	<?php } else { ?>
-		wb_show_alert("<?php echo str_replace(array('"', "\r", "\n"), array('\"', "", "<br/>"), $wb_form_send_state); ?>", "<?php echo $wb_form_send_success ? "success" : "danger"; ?>");
+		wb_show_alert("<?php echo str_replace(array('"', "\r", "\n"), array('\\"', "", "<br/>"), $wb_form_send_state); ?>", "<?php echo $wb_form_send_success ? "success" : "danger"; ?>");
 	<?php } ?>
 <?php } ?>
 });    </script>
@@ -95,9 +129,9 @@
 			'children' => array()
 		)
 	)
-)); ?><div class="clearfix"></div></div></div></div></div></div></div></div><div id="wb_main_a188dda3a4f802fb4bd7a40b8ed9ac92" class="wb_element wb-layout-element" data-plugin="LayoutElement"><div class="wb_content wb-layout-vertical"><div id="a188dda381b1760be2e55d7e401960f8" class="wb_element wb-layout-element" data-plugin="LayoutElement"><div class="wb_content wb-layout-horizontal"><div id="a188dda381b17743613b976c116cc958" class="wb_element wb-anim-entry wb-anim wb-anim-fade-in-none wb-layout-element" data-plugin="LayoutElement" data-wb-anim-entry-time="0.6" data-wb-anim-entry-delay="0"><div class="wb_content wb-layout-vertical"><div id="a188dda381b1784f37f9d6644cda8e8e" class="wb_element wb_text_element" data-plugin="TextArea" style=" line-height: normal;"><h1 class="wb-stl-heading1" style="text-align: center;"><span style="background-color:#000000;"><span style="color:rgba(255,255,255,1);"><strong>Contacto</strong></span></span></h1></div></div></div></div></div><div id="a188dda381b1793646c0234741111e5b" class="wb_element wb-anim-entry wb-anim wb-anim-fade-in-none wb-layout-element" data-plugin="LayoutElement" data-wb-anim-entry-time="0.6" data-wb-anim-entry-delay="0"><div class="wb_content wb-layout-vertical"><div id="a188dda381b17aa85d0ebbf55b311067" class="wb_element wb-layout-element" data-plugin="LayoutElement"><div class="wb_content wb-layout-horizontal"><div id="a188dda381b17e452c498d1a95daaae4" class="wb_element wb-layout-element" data-plugin="LayoutElement"><div class="wb_content wb-layout-vertical"><div id="a188dda381b17f0df09ade4d65b2295d" class="wb_element wb_element_picture" data-plugin="Picture" title=""><div class="wb_picture_wrap"><div class="wb-picture-wrapper" style="overflow: visible; display: flex"><svg xmlns="http://www.w3.org/2000/svg" width="50" viewBox="0 0 1793.982 1793.982" style="direction: ltr; color:#ff8d52"><text x="1.501415" y="1537.02" font-size="1792" fill="currentColor" style='font-family: "FontAwesome"'></text></svg></div></div></div><div id="a188dda381b1800bd64bf4fdf2f1f0ff" class="wb_element wb_text_element" data-plugin="TextArea" style=" line-height: normal;"><p class="wb-stl-normal" style="text-align: center;"><strong>Correo electrónico:</strong></p><p class="wb-stl-normal">
+)); ?><div class="clearfix"></div></div></div></div></div></div></div></div><div id="wb_main_a188dda3a4f802fb4bd7a40b8ed9ac92" class="wb_element wb-layout-element" data-plugin="LayoutElement"><div class="wb_content wb-layout-vertical"><div id="a188dda381b1760be2e55d7e401960f8" class="wb_element wb-layout-element" data-plugin="LayoutElement"><div class="wb_content wb-layout-horizontal"><div id="a188dda381b17743613b976c116cc958" class="wb_element wb-anim-entry wb-anim wb-anim-fade-in-none wb-layout-element" data-plugin="LayoutElement" data-wb-anim-entry-time="0.6" data-wb-anim-entry-delay="0"><div class="wb_content wb-layout-vertical"><div id="a188dda381b1784f37f9d6644cda8e8e" class="wb_element wb_text_element" data-plugin="TextArea" style=" line-height: normal;"><h1 class="wb-stl-heading1" style="text-align: center;"><span style="background-color:#000000;"><span style="color:rgba(255,255,255,1);"><strong>Contacto</strong></span></span></h1></div></div></div></div></div><div id="a188dda381b1793646c0234741111e5b" class="wb_element wb-anim-entry wb-anim wb-anim-fade-in-none wb-layout-element" data-plugin="LayoutElement" data-wb-anim-entry-time="0.6" data-wb-anim-entry-delay="0"><div class="wb_content wb-layout-vertical"><div id="a188dda381b17aa85d0ebbf55b311067" class="wb_element wb-layout-element" data-plugin="LayoutElement"><div class="wb_content wb-layout-horizontal"><div id="a188dda381b17e452c498d1a95daaae4" class="wb_element wb-layout-element" data-plugin="LayoutElement"><div class="wb_content wb-layout-vertical"><div id="a188dda381b17f0df09ade4d65b2295d" class="wb_element wb_element_picture" data-plugin="Picture" title="Correo electrónico de contacto TYR Automation"><div class="wb_picture_wrap"><div class="wb-picture-wrapper" style="overflow: visible; display: flex"><svg xmlns="http://www.w3.org/2000/svg" width="50" viewBox="0 0 1793.982 1793.982" style="direction: ltr; color:#ff8d52"><text x="1.501415" y="1537.02" font-size="1792" fill="currentColor" style='font-family: "FontAwesome"'>&#xf0e0;</text></svg></div></div></div><div id="a188dda381b1800bd64bf4fdf2f1f0ff" class="wb_element wb_text_element" data-plugin="TextArea" style=" line-height: normal;"><p class="wb-stl-normal" style="text-align: center;"><strong>Correo electrónico:</strong></p><p class="wb-stl-normal">
 
-</p><p class="wb-stl-normal" style="text-align: center;">racevedocontrol@gmail.com</p></div></div></div><div id="a188dda381b1816b4140bd1912d1d012" class="wb_element wb-layout-element" data-plugin="LayoutElement"><div class="wb_content wb-layout-vertical"><div id="a188dda381b1823b9dbe8773e3823180" class="wb_element wb_element_picture" data-plugin="Picture" title=""><div class="wb_picture_wrap"><div class="wb-picture-wrapper" style="overflow: visible; display: flex"><svg xmlns="http://www.w3.org/2000/svg" width="50" viewBox="0 0 1793.982 1793.982" style="direction: ltr; color:#ff8d52"><text x="385.501415" y="1537.02" font-size="1792" fill="currentColor" style='font-family: "FontAwesome"'></text></svg></div></div></div><div id="a188dda381b1830a868e4d148941958e" class="wb_element wb_text_element" data-plugin="TextArea" style=" line-height: normal;"><p class="wb-stl-normal" style="text-align: center;"><strong>Dirección:</strong></p><p class="wb-stl-normal">
+</p><p class="wb-stl-normal" style="text-align: center;">racevedocontrol@gmail.com</p></div></div></div><div id="a188dda381b1816b4140bd1912d1d012" class="wb_element wb-layout-element" data-plugin="LayoutElement"><div class="wb_content wb-layout-vertical"><div id="a188dda381b1823b9dbe8773e3823180" class="wb_element wb_element_picture" data-plugin="Picture" title="Ubicación de TYR Automation en Cuautitlán Izcalli"><div class="wb_picture_wrap"><div class="wb-picture-wrapper" style="overflow: visible; display: flex"><svg xmlns="http://www.w3.org/2000/svg" width="50" viewBox="0 0 1793.982 1793.982" style="direction: ltr; color:#ff8d52"><text x="385.501415" y="1537.02" font-size="1792" fill="currentColor" style='font-family: "FontAwesome"'>&#xf041;</text></svg></div></div></div><div id="a188dda381b1830a868e4d148941958e" class="wb_element wb_text_element" data-plugin="TextArea" style=" line-height: normal;"><p class="wb-stl-normal" style="text-align: center;"><strong>Dirección:</strong></p><p class="wb-stl-normal">
 
 </p><p class="wb-stl-normal" style="text-align: center;">Cuautitlan Izcalli</p><p class="wb-stl-normal">
 

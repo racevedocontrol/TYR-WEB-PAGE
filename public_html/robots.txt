@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://tyrautomation.com/sitemap.xml
+
+# Disallow admin/builder paths
+Disallow: /ncsitebuilder/
+Disallow: /tmp/
+Disallow: /logs/
+Disallow: /etc/
+Disallow: /mail/
+Disallow: /ssl/
+Disallow: /access-logs/
+
+# Crawl-delay for polite crawling
+Crawl-delay: 1

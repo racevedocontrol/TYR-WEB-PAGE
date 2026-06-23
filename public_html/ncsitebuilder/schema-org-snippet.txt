@@ -1,0 +1,46 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "IndustrialBusiness",
+  "name": "TYR Automation",
+  "alternateName": "TYR Automation México",
+  "url": "https://tyrautomation.com",
+  "logo": "https://tyrautomation.com/gallery/favicons/favicon-192x192.png",
+  "description": "Integración de sistemas de control y automatización industrial. Diseño y fabricación de tableros PLC certificados UL 508A, programación PLC/HMI, desarrollo SCADA y soluciones llave en mano para OEM y fabricantes en México.",
+  "foundingLocation": {
+    "@type": "Place",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Cuautitlán Izcalli",
+      "addressRegion": "Estado de México",
+      "addressCountry": "MX"
+    }
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Cuautitlán Izcalli",
+    "addressRegion": "Estado de México",
+    "addressCountry": "MX"
+  },
+  "email": "racevedocontrol@gmail.com",
+  "sameAs": [
+    "https://tyrautomation.com"
+  ],
+  "serviceArea": {
+    "@type": "Country",
+    "name": "México"
+  },
+  "knowsAbout": [
+    "Automatización industrial",
+    "Tableros de control PLC",
+    "Programación PLC Allen-Bradley",
+    "Programación PLC Siemens",
+    "Desarrollo HMI/SCADA",
+    "Tableros certificados UL 508A",
+    "Control y automatización de procesos",
+    "Modernización de controles industriales",
+    "Puesta en marcha de sistemas de control",
+    "Ciclo integral del agua"
+  ]
+}
+</script>

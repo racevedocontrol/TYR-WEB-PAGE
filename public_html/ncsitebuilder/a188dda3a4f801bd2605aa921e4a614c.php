@@ -1,24 +1,57 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
 	<script type="text/javascript">
 			</script>
 	<meta http-equiv="content-type" content="text/html; charset=utf-8" />
-	<title><?php echo htmlspecialchars((isset($seoTitle) && $seoTitle !== "") ? $seoTitle : "About us"); ?></title>
+	<title><?php echo htmlspecialchars((isset($seoTitle) && $seoTitle !== "") ? $seoTitle : "Nosotros | TYR Automation - Integradores de Sistemas de Control"); ?></title>
 	<base href="{{base_url}}" />
 	<?php echo isset($sitemapUrls) ? (generateCanonicalUrl($sitemapUrls)."\n") : ""; ?>	
 	
-						<meta name="viewport" content="width=device-width, initial-scale=1" />
-					<meta name="description" content="<?php echo htmlspecialchars((isset($seoDescription) && $seoDescription !== "") ? $seoDescription : "About us"); ?>" />
-			<meta name="keywords" content="<?php echo htmlspecialchars((isset($seoKeywords) && $seoKeywords !== "") ? $seoKeywords : "About us"); ?>" />
-			
+			<meta name="viewport" content="width=device-width, initial-scale=1" />
+			<meta name="description" content="<?php echo htmlspecialchars((isset($seoDescription) && $seoDescription !== "") ? $seoDescription : "TYR Automation es un integrador y consultor de sistemas de control y automatización industrial en México. Conozca nuestro equipo de técnicos, ingenieros y servicio en campo."); ?>" />
+		<meta name="keywords" content="<?php echo htmlspecialchars((isset($seoKeywords) && $seoKeywords !== "") ? $seoKeywords : "TYR Automation equipo, integradores sistemas control, técnicos tableros PLC, ingenieros automatización, servicio campo México"); ?>" />
+		
 	<!-- Facebook Open Graph -->
-		<meta property="og:title" content="<?php echo htmlspecialchars((isset($seoTitle) && $seoTitle !== "") ? $seoTitle : "About us"); ?>" />
-			<meta property="og:description" content="<?php echo htmlspecialchars((isset($seoDescription) && $seoDescription !== "") ? $seoDescription : "About us"); ?>" />
+		<meta property="og:title" content="<?php echo htmlspecialchars((isset($seoTitle) && $seoTitle !== "") ? $seoTitle : "Nosotros | TYR Automation - Integradores de Sistemas de Control"); ?>" />
+			<meta property="og:description" content="<?php echo htmlspecialchars((isset($seoDescription) && $seoDescription !== "") ? $seoDescription : "TYR Automation es un integrador y consultor de sistemas de control y automatización industrial en México. Conozca nuestro equipo de técnicos, ingenieros y servicio en campo."); ?>" />
 			<meta property="og:image" content="<?php echo htmlspecialchars((isset($seoImage) && $seoImage !== "") ? "{{base_url}}".$seoImage : ""); ?>" />
-			<meta property="og:type" content="article" />
+			<meta property="og:type" content="website" />
 			<meta property="og:url" content="__wb_curr_url__" />
+			<meta property="og:site_name" content="TYR Automation" />
+			<meta property="og:locale" content="es_MX" />
 		<!-- Facebook Open Graph end -->
+
+	<!-- Twitter Cards -->
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:title" content="<?php echo htmlspecialchars((isset($seoTitle) && $seoTitle !== "") ? $seoTitle : "Nosotros | TYR Automation - Integradores de Sistemas de Control"); ?>" />
+	<meta name="twitter:description" content="<?php echo htmlspecialchars((isset($seoDescription) && $seoDescription !== "") ? $seoDescription : "TYR Automation es un integrador y consultor de sistemas de control y automatización industrial en México."); ?>" />
+	<meta name="twitter:image" content="<?php echo htmlspecialchars((isset($seoImage) && $seoImage !== "") ? "{{base_url}}".$seoImage : ""); ?>" />
+	<!-- Twitter Cards end -->
+
+	<!-- Schema.org JSON-LD -->
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "AboutPage",
+		"name": "Nosotros | TYR Automation",
+		"description": "TYR Automation es un integrador y consultor de sistemas de control y automatización industrial en México.",
+		"url": "https://tyrautomation.com/About-us/",
+		"mainEntity": {
+			"@type": "IndustrialBusiness",
+			"name": "TYR Automation",
+			"url": "https://tyrautomation.com",
+			"email": "racevedocontrol@gmail.com",
+			"address": {
+				"@type": "PostalAddress",
+				"addressLocality": "Cuautitlán Izcalli",
+				"addressRegion": "Estado de México",
+				"addressCountry": "MX"
+			}
+		}
+	}
+	</script>
+	<!-- Schema.org end -->
 
 		<meta name="generator" content="Website Builder" />
 			<script src="js/common-bundle.js?ts=20260425012818" type="text/javascript"></script>
@@ -26,6 +59,7 @@
 	<link href="css/common-bundle.css?ts=20260425012818" rel="stylesheet" type="text/css" />
 	<link href="https://fonts.googleapis.com/css?family=Inter:400,700&amp;subset=cyrillic,cyrillic-ext,greek,greek-ext,latin,latin-ext,vietnamese" rel="stylesheet" type="text/css" />
 	<link href="https://fonts.googleapis.com/css?family=Amaranth:400&amp;subset=latin" rel="stylesheet" type="text/css" />
+	<link href="https://fonts.googleapis.com/css?family=Roboto:100,100i,300,300i,400,400i,500,500i,700,700i,900,900i&amp;subset=cyrillic,cyrillic-ext,greek,greek-ext,latin,latin-ext,vietnamese" rel="stylesheet" type="text/css" />
 	<link href="css/a188dda3a4f801bd2605aa921e4a614c-bundle.css?ts=20260425012818" rel="stylesheet" type="text/css" id="wb-page-stylesheet" />
 	<ga-code/><link rel="apple-touch-icon" type="image/png" sizes="120x120" href="gallery/favicons/favicon-120x120.png"><link rel="icon" type="image/png" sizes="120x120" href="gallery/favicons/favicon-120x120.png"><link rel="apple-touch-icon" type="image/png" sizes="152x152" href="gallery/favicons/favicon-152x152.png"><link rel="icon" type="image/png" sizes="152x152" href="gallery/favicons/favicon-152x152.png"><link rel="apple-touch-icon" type="image/png" sizes="180x180" href="gallery/favicons/favicon-180x180.png"><link rel="icon" type="image/png" sizes="180x180" href="gallery/favicons/favicon-180x180.png"><link rel="icon" type="image/png" sizes="192x192" href="gallery/favicons/favicon-192x192.png"><link rel="apple-touch-icon" type="image/png" sizes="60x60" href="gallery/favicons/favicon-60x60.png"><link rel="icon" type="image/png" sizes="60x60" href="gallery/favicons/favicon-60x60.png"><link rel="apple-touch-icon" type="image/png" sizes="76x76" href="gallery/favicons/favicon-76x76.png"><link rel="icon" type="image/png" sizes="76x76" href="gallery/favicons/favicon-76x76.png"><link rel="icon" type="image/png" href="gallery/favicons/favicon.png">
 	<script type="text/javascript">
@@ -47,15 +81,15 @@
 			var data = {
 				event: "wb_contact_form_sent",
 				data: {
-					state: "<?php echo str_replace('"', '\"', $wb_form_send_state); ?>",
+					state: "<?php echo str_replace('"', '\\"', $wb_form_send_state); ?>",
 					type: "<?php echo $wb_form_send_success ? "success" : "danger"; ?>"
 				}
 			};
-			window.parent.postMessage(data, "<?php echo str_replace('"', '\"', popSessionOrGlobalVar("wb_target_origin")); ?>");
+			window.parent.postMessage(data, "<?php echo str_replace('"', '\\"', popSessionOrGlobalVar("wb_target_origin")); ?>");
 		}
 	<?php $wb_form_send_success = false; $wb_form_send_state = null; $wb_form_popup_mode = false; ?>
 	<?php } else { ?>
-		wb_show_alert("<?php echo str_replace(array('"', "\r", "\n"), array('\"', "", "<br/>"), $wb_form_send_state); ?>", "<?php echo $wb_form_send_success ? "success" : "danger"; ?>");
+		wb_show_alert("<?php echo str_replace(array('"', "\r", "\n"), array('\\"', "", "<br/>"), $wb_form_send_state); ?>", "<?php echo $wb_form_send_success ? "success" : "danger"; ?>");
 	<?php } ?>
 <?php } ?>
 });    </script>
