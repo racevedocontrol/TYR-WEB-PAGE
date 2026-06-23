@@ -1,0 +1,1 @@
+{"files":{"key":{},"csr":{},"certificate":{}},"uniques":{"certificate":{"friendly_name":{}},"key":{"friendly_name":{},"modulus:ecdsa_curve_name:ecdsa_public":{}},"csr":{"friendly_name":{}}},"indexes":{"csr":{"modulus":{},"commonName":{}},"certificate":{"modulus":{},"subject.commonName":{}}}}

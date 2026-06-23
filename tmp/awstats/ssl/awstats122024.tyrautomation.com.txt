@@ -1,0 +1,2009 @@
+AWSTATS DATA FILE 7.8 (build 20200416)
+# If you remove this file, all statistics for date 202412 will be lost/reset.
+# Last config file used to build this data file was /home/tyrahsyt/tmp/awstats/ssl/awstats.tyrautomation.com.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2018                
+POS_TIME 2696                
+POS_VISITOR 43185               
+POS_DAY 57578               
+POS_DOMAIN 3533                
+POS_LOGIN 4292                
+POS_ROBOT 4447                
+POS_WORMS 5140                
+POS_EMAILSENDER 5271                
+POS_EMAILRECEIVER 5414                
+POS_SESSION 58421               
+POS_SIDER 58622               
+POS_FILETYPES 5549                
+POS_DOWNLOADS 5759                
+POS_OS 5807                
+POS_BROWSER 6123                
+POS_SCREENSIZE 7839                
+POS_UNKNOWNREFERER 7913                
+POS_UNKNOWNREFERERBROWSER 8869                
+POS_ORIGIN 9383                
+POS_SEREFERRALS 9521                
+POS_PAGEREFS 9699                
+POS_SEARCHWORDS 9998                
+POS_KEYWORDS 10150               
+POS_MISC 2360                
+POS_ERRORS 10209               
+POS_CLUSTER 4148                
+POS_SIDER_404 10325               
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20250101002214 42 8807 12671944028334
+FirstTime 20241201001731
+LastTime 20241231231000
+LastUpdate 20250101074416 42 0 41 0 0
+TotalVisits 480                 
+TotalUnique 357                 
+MonthHostsKnown 0                   
+MonthHostsUnknown 374                 
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+DirectorSupport 0 0 0
+TotalMisc 0 0 0
+QuickTimeSupport 0 0 0
+RealPlayerSupport 0 0 0
+AddToFavourites 0 0 0
+PDFSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+JavaEnabled 0 0 0
+JavascriptDisabled 0 0 0
+FlashSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 35 101 13479242 28 52 296985
+1 32 34 327243 8 19 25657
+2 28 35 479675 34 74 1983439
+3 20 21 157619 171 180 90863
+4 13 15 137333 293 304 432266
+5 32 83 8705855 4 12 328051
+6 26 29 276532 264 281 289837
+7 33 42 521515 47 57 165703
+8 23 52 4337539 37 154 44876
+9 38 52 662163 266 275 54048
+10 44 47 446952 46 64 474791
+11 29 30 314903 37 52 79003
+12 29 42 3923294 28 34 9818
+13 16 18 181236 755 758 76189
+14 24 113 17311515 17 27 207982
+15 34 34 253796 366 368 76457
+16 28 68 9346131 164 186 173315
+17 31 32 244611 137 140 53562
+18 13 13 185695 547 551 112464
+19 23 23 218374 11 28 400053
+20 33 36 340241 170 187 348148
+21 28 53 4275394 18 41 660700
+22 20 54 4850901 18 43 884093
+23 36 45 927742 460 466 107319
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 25 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 38
+us 122 235 14706231
+ru 101 103 1082647
+jp 89 89 596499
+ro 81 81 541743
+cn 65 81 991825
+at 30 30 201544
+mx 21 268 50673668
+dk 20 20 134350
+lt 14 14 94064
+gb 12 12 72572
+de 11 11 90178
+ca 11 13 202820
+cl 10 10 179595
+se 10 15 192380
+ua 9 14 642992
+al 6 6 69908
+in 6 9 284609
+pl 5 5 29621
+gr 5 5 33510
+fr 4 6 150493
+bg 4 4 75277
+be 3 5 70262
+tz 3 3 17753
+au 3 4 45180
+hn 3 4 25135
+sc 2 2 46240
+cz 2 2 46240
+it 1 1 6700
+my 2 2 46240
+nl 1 2 31776
+ir 2 5 115068
+zz 1 1 23120
+br 0 1 293673
+id 2 2 13400
+eu 2 2 46240
+eg 2 2 13404
+lv 2 2 11834
+az 1 1 6710
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 25 first Hits must be first (order not required for others)
+BEGIN_ROBOT 15
+Googlebot/ 107 2815583 20241230193224 0
+bot[\s_+:,\.\;\/\\-] 35 1913949 20241228100548 0
+no_user_agent 19 439408 20241230231537 0
+AhrefsBot/ 18 209230 20241230113405 0
+MJ12bot/ 10 59172 20241230013514 0
+Googlebot\-Image/ 6 150456 20241222103738 0
+SemrushBot/ 5 27031 20241227125345 0
+Go\-http\-client/ 4 26807 20241231150515 0
+nbot 4 489980 20241223220517 0
+survey 3 69396 20241206020039 0
+Apache\-HttpClient/ 3 20100 20241230060040 0
+bingbot/ 2 587346 20241213215313 0
+link 1 6700 20241206164947 0
+crawl 1 6700 20241218005156 0
+scrapy 1 6700 20241230170659 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 8
+jpg 332 64042537 0 0
+css 24 587352 0 0
+html 592 5050370 0 0
+woff2 4 308640 0 0
+png 14 70490 0 0
+xml 1 231 0 0
+php 71 476594 0 0
+js 34 1369287 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 0
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 18
+win8.1 1 1
+macosx 27 17
+win10 489 332
+linuxubuntu 7 7
+macosx13 2 2
+androidkitkat 2 2
+android10 4 4
+ios_iphone 245 164
+winnt 4 4
+linux 67 34
+macosx15 35 21
+linuxcentos 1 1
+win7 43 16
+Unknown 139 57
+androidoreo 1 1
+macosx6 1 1
+android 3 3
+macosx12 1 1
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 82
+chrome105.0.0.0 12 7
+chrome63.0.3239.132 9 5
+opera89.0.4447.51 4 4
+firefox20.6.14 1 1
+chrome83.0.4103.97 1 1
+firefox114.0 13 13
+chrome91.0.4472.114 6 6
+opera93.0.0.0 1 1
+firefox123.0 1 1
+chrome115.0.0.0 1 1
+chrome122.0.0.0 6 5
+firefox17.0 1 1
+safari15.4 2 2
+chrome91.0.4472.124 2 2
+chrome120.0.0.0 71 71
+safari11.0 1 1
+chrome127.0.0.0 3 3
+safari5.0.5 1 1
+safari17.2 4 4
+chrome104.0.5112.79 5 1
+chrome78.0.3904.108 4 4
+chrome110.0.0.0 2 2
+opera114.0.0.0 1 1
+chrome125.0.0.0 5 5
+chrome51.0.2704.103 4 4
+chrome92.0.4515.107 24 1
+chrome124.0.6367.60 4 4
+chrome107.0.0.0 6 3
+chrome89.0.4389.82 2 2
+safari15.6.6 24 1
+lg\- 24 1
+chrome61.0.3163.100 1 1
+chrome81.0.4044.129 1 1
+chrome131.0.0.0 157 10
+chrome59.0.3071.104 2 2
+safari13.0.3 145 145
+firefox115 3 3
+android 2 2
+chrome89.0.4389.114 5 5
+chrome121.0.0.0 1 1
+firefox77.0 1 1
+chrome90.0.4430.85 5 5
+firefox28.0 2 2
+safari17.0 2 2
+safari15.3 1 1
+chrome96.0.4664.110 154 148
+chrome124.0.6367.78 2 2
+chrome124.0.6367.91 2 2
+chrome124.0.6367.62 2 2
+chrome129.0.0.0 19 11
+chrome124.0.6367.119 4 4
+chrome75.0.3770.80 1 1
+chrome108.0.0.0 10 1
+safari 71 13
+firefox130.0 1 1
+safari18.1 1 1
+chrome63.0.3239.84 2 2
+chrome114.0.0.0 36 35
+chrome76.0.1255.88 1 1
+firefox126.0 1 1
+chrome87.0.4280.88 9 3
+chrome124.0.0.0 7 7
+chrome109.0.0.0 24 1
+chrome124.0.6367.92 4 4
+chrome130.0.0.0 2 2
+firefox133.0 1 1
+chrome124.0.6367.61 2 2
+chrome58.0.3029.110 1 1
+firefox131.0 1 1
+chrome77.0.3865.75 1 0
+chrome80.0.3987.162 1 1
+chrome71.0.2623.112 2 2
+chrome74.0.3729.169 3 3
+mozilla 95 38
+chrome119.0.0.0 1 1
+Unknown 16 14
+netscape5.0 4 4
+chrome100.0.4896.60 4 4
+chrome128.0.0.0 1 1
+chrome69.0.3497.81 1 1
+chrome124.0.6367.93 4 4
+edge44 8 8
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 11
+Mozilla/5.0_researchscan.comsys.rwth-aachen.de 20241226201748
+Mozilla/5.0_(compatible) 20241231091600
+Mozilla/5.0_(compatible;_Dataprovider.com) 20241219214547
+python-requests/2.25.1 20241212183844
+Python/3.11_aiohttp/3.9.5 20241230005934
+Mozilla/5.0_(compatible;_InternetMeasurement/1.0;__https://internet-measurement.com/) 20241230145110
+Mozilla/5.0_(compatible;_CensysInspect/1.1;__https://about.censys.io/) 20241229124750
+LG-LX550_AU-MIC-LX550/2.0_MMP/2.0_Profile/MIDP-2.0_Configuration/CLDC-1.1 20241229081957
+ALittle_Client 20241209064514
+python-requests/2.32.3 20241229082012
+Expanse,_a_Palo_Alto_Networks_company,_searches_across_the_global_IPv4_space_multiple_times_per_day_to_identify_customers&#39;_presences_on_the_Internet._If_you_would_like_to_be_excluded_from_our_scans,_please_send_IP_addresses/domains_to:_scaninfo@paloaltonetworks.com 20241213171739
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 5
+Python/3.11_aiohttp/3.9.5 20241230005934
+Expanse,_a_Palo_Alto_Networks_company,_searches_across_the_global_IPv4_space_multiple_times_per_day_to_identify_customers&#39;_presences_on_the_Internet._If_you_would_like_to_be_excluded_from_our_scans,_please_send_IP_addresses/domains_to:_scaninfo@paloaltonetworks.com 20241213171739
+python-requests/2.32.3 20241229082012
+python-requests/2.25.1 20241212183844
+ALittle_Client 20241209064514
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 416 466
+From1 5 5
+From2 4 5
+From3 2 6
+From4 241 590
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 2
+www_google_com 3 4
+google_com 1 1
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 25 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 3
+http://198.187.29.20:80 2 2
+http://198.187.29.20:80/gallery/316462873_854610065990967_2693234714003668768_n.jpg 0 2
+https://mail.tyrautomation.com 0 2
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 25 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 3
+500 46 36800
+403 52 468
+404 4010 509793
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 1191
+/comments.php 1 -
+/disagraeosc.php 6 -
+/installer.php 2 www.google.com
+/admin/function.php 3 -
+/ovagldxow.php 1 -
+/css/cloud.php 14 -
+/log.php 3 -
+/indoxploit.php 1 -
+/phpinfo.php 3 -
+/post.php 2 -
+/wsa.php 2 -
+/dir.php 1 -
+/ideo.asf.php 1 -
+/plugin.php 2 -
+/public/plugins/elfinder/connectors/php/connector.php 1 -
+/Blog/installer.php 2 www.google.com
+/wp-includes/makeasmtp.php 1 -
+/wp-admin/includes/index.php 1 -
+/newsite 2 -
+/max.php 1 -
+/links.php 1 -
+/colour.php 6 -
+/moddofuns.php 1 -
+/jesIpp.php 1 -
+/new/installer.php 2 www.google.com
+/wp-content/plugins/awesome-coming-soon/come.php 14 -
+/wp-content/plugins/wp-membership/languages/wpmembership.pot 1 -
+/pdo.inc.php 1 -
+/blkdimxx.php 1 -
+/2015/installer.php 2 www.google.com
+/shdh.php 1 -
+/cookie.php 8 -
+/don.php 1 -
+/wp-content/plugins/post-smtp/readme.txt 1 -
+/webadmin.php 1 -
+/fxcexgle.php 7 -
+/cadastro-2.php 5 -
+/app/ 2 -
+/eq2hbpgs.php 7 -
+/nutraxs_profile.php 1 -
+/sitemap.xml.gz 1 -
+/ayk.php 1 -
+/snd.php 1 -
+/con.php 1 -
+/fi2.php 5 -
+/saogcnnq.php 1 -
+/wp-content/plugins/armember-membership/readme.txt 1 -
+/jquery.Jcrop.min.php 1 -
+/wp-content/plugins/capability-manager-enhanced/readme.txt 1 -
+/wp-includes/Requests/about.php 15 -
+/wp-set.php 1 -
+/wp-content/plugins/woocommerce-upload-files/js/wcuf-admin-menu.js 1 -
+/wp/installer.php 2 www.google.com
+/pomo.php 1 -
+/amdohddh.php 1 -
+/4price.php 4 -
+/BACKUP/installer.php 2 www.google.com
+/wp-admin/user/cloud.php 14 -
+/wp-admin/js/widgets/xmrlpc.php 14 -
+/wp-admin/js/widgets/cloud.php 14 -
+/22.php 8 -
+/hello.php 6 -
+/wp-content/updraft/about.php 14 -
+/wp-content/plugins/essential-addons-for-elementor-lite/readme.txt 2 www.google.com
+/z.php 1 -
+/Auth.php 7 -
+/wp-content/plugins/ultimate-member/readme.txt 2 -
+/1p.php 7 -
+/old 2 -
+/form.php 1 -
+/come.php 1 -
+/heck.php 1 -
+/config.php7 6 -
+/mode.php 1 -
+/js/header-rollup-554.js 1 -
+/txril3fp.php 1 -
+/class-wp-simplepie-sanitize-kses-stream.php 1 -
+/chqbpmma.php 1 -
+/arhr.php 1 -
+/1.php 2 -
+/BjjOaTl.php 1 -
+/wp-content/themes/bolster/include/lang_upload.php 1 -
+/depotcv.php 7 -
+/disagraep.php 6 -
+/jasmine.php 1 -
+/images/cloud.php 14 -
+/class-wp-feed.php 1 -
+/editor.php 1 -
+/public/plugins/plupload/examples/upload.php 1 -
+/wp-content/plugins/userpro/changelog.txt 2 -
+/robots.php 1 -
+/test/installer.php 2 www.google.com
+/users.php 1 -
+/shell1.php 1 -
+/gkiliuew.php 1 -
+/core 2 -
+/wp-content/plugins/jobboardwp/readme.txt 1 -
+/crypted.php 1 -
+/wp-content/plugins/scripts-organizer/plugins/meta-box/readme.txt 1 -
+/gawean.php 1 -
+/pvt.php 1 -
+/makeasmtp.php 3 -
+/CasperExV1.php 1 -
+/wp-content/plugins/linkpreview/db.php 14 -
+/tyrautomation 2 www.google.com
+//blog/wp-includes/wlwmanifest.xml 4 -
+/v2.php 1 -
+/ovabpkrwp.php 1 -
+/xmlrpc.php0 1 -
+/w0.php 1 -
+/ans.php 1 -
+/wp-content/plugins/Ultimate_AI/assets/css/style.css 1 -
+/bless.php 1 -
+/adminfuns.php7 14 -
+/wordpress/wp-admin/install.php 4 -
+/alumni_reg.php 7 -
+/wp-settings.php 1 -
+/mah.php 2 -
+/wp-content/plugins/woocommerce-jetpack/readme.txt 1 -
+/error.php 5 -
+/meta.php 1 -
+/wp-admin/js/about.php 27 -
+/ovafpdxtp.php 1 -
+/.well-known/acme-challenge/xmrlpc.php 14 -
+//sito/wp-includes/wlwmanifest.xml 4 -
+/hmAPXCCKg.php 1 -
+/access.php 6 -
+/archive_tar.php 1 -
+/hnkmhdbj.php 1 -
+/abe.php 1 -
+/Contacts/ 15 -
+/file.php 3 -
+/wp-admin/maint/index.php 1 -
+/wp-content/plugins/wp-theme-editor/include.php 14 -
+/po8sa.php 1 -
+/network.php 1 -
+/images/editor/separator.gif 1 -
+/alfa-rex2.php 1 -
+/Caplogn.php 1 -
+/demo/installer.php 2 www.google.com
+/new/wp-admin/setup-config.php 2 -
+/class-controller-theme-comment.php 1 -
+/wp-content/themes/about.php 15 -
+/filter.php 1 -
+/class-db.php 1 -
+/test 2 -
+/wp-includes/block-patterns/about.php 14 -
+/class-wp-cmd.php/fied.php 3 -
+/datbvwgi.php 1 -
+/load.php 1 -
+/theme.php 2 -
+/upload_file1.php 1 -
+/0z.php 1 -
+/variant_div.php 1 -
+/plugins/system/debug/debug.xml 1 -
+/sts.php 1 -
+/wp-content/plugins/wp-mailinglist/css/colorbox.css 1 -
+/native.php 1 -
+/wp-class-entry-shield.php 1 -
+/flower.php 7 -
+/wp-includes/rest-api/about.php 14 -
+/wp-admin/images/cloud.php 14 -
+/images/ 5 binance.com
+/random_bytes_constants.php 1 -
+/wp-content/themes/twentyeleven/functions.php 1 -
+/ms-cloud.php 1 -
+/blog/wp-includes/css/buttons.css 1 -
+/wp-class.php 1 -
+/css/index.php 1 -
+/wp-content/debug.log 1 -
+/batm.php 1 -
+/adzlmx.php 1 -
+/0.php 3 -
+/wp-content/themes/wp-pridmag/init.php 3 -
+/css.php 9 -
+/feoatiaq.php 1 -
+/.well-known/acme-challenge/cloud.php 27 -
+/hcapmaster_comps.php 1 -
+/sxo.php 1 -
+/wp-xl504.php 1 -
+/pushy.php 1 -
+/class-wp-sitemaps-admin.php 1 -
+/new/wp-admin/install.php 4 -
+/admin.php1 5 -
+/link.php 2 -
+/old/wp-admin/setup-config.php 2 -
+/baxa1.php 1 -
+/ncoa5epc.php 1 -
+/wp-content/plugins/WordPressCore/include.php 1 -
+/content.php888 5 -
+//2020/wp-includes/wlwmanifest.xml 2 -
+/wp-includes/repeater.php 14 -
+/privacy.php 1 -
+/thems.php 1 -
+/wp-content/themes/footysquare/include/lang_upload.php 1 -
+/class-wp-tokens.php 1 -
+/find.php 1 -
+/map.php 1 -
+/browse.php 6 -
+/ktgob.php 1 -
+/administrator/language/en-GB/install.xml 1 -
+/module.tag.idv1.php 1 -
+/avaa.php 14 -
+/error_exception.php 1 -
+/udd.php 1 -
+/eew.php 1 -
+/eqw5de.php 1 -
+/helienhfmpjsg.php 1 -
+/msicgzml.php 1 -
+/reader.php 1 -
+/wp-content/themes/spikes-black/include/lang_upload.php 1 -
+/wp-content/plugins/simple/simple.php 14 -
+/feedback.php 1 -
+/haiterus.php 7 -
+/wp-content/plugins/nd-shortcodes/readme.txt 1 -
+/wp-content/plugins/wp-wc-affiliate-program/languages/rtwwwap-wp-wc-affiliate-program.pot 1 -
+/class-wp-smtp-bar.php 1 -
+/2013/installer.php 2 www.google.com
+/backup/installer.php 2 www.google.com
+/wp-content/plugins/wpcargo/readme.txt 1 -
+/repeater.php 15 -
+/wp-admin/maint/maint/ajax-actions.php 14 -
+/admin/controller/extension/extension/ 5 binance.com
+/by.php 1 -
+/fm.php 1 -
+/2009/installer.php 2 www.google.com
+/src_api.php 1 -
+/b.php 1 -
+/dashicons.php 1 -
+/text.php 4 -
+/BIBIL_0DAY.php 6 -
+/auewvtet.php 1 -
+/wp-content/plugins/wp-seopress/readme.txt 1 -
+/WordPress/installer.php 2 www.google.com
+//xmlrpc.php 2 -
+/b1ack.php 1 -
+/ovarkznvx.php 1 -
+/wp-content/plugins/armember/documentation/index.html 1 -
+/ulc3.php 1 -
+/wp-content/plugins/seoo/wsoyanz1.php 14 -
+/administrator/help/en-GB/toc.json 1 -
+/admin/includes/general.js 1 -
+/vohme44m.php 1 -
+/New/installer.php 2 www.google.com
+/sys.php 1 -
+/wp-content/plugins/wp-job-portal/readme.txt 1 -
+/autoload_classmap.php 7 -
+/upfile.php 3 -
+/wp-content/plugins/superlogoshowcase-wp/css/sls-wp-admin.css 1 -
+/aksinet.php 5 -
+/admin/plugins/plupload/examples/upload.php 1 -
+/user.php 1 -
+/wp-admin/includes/about.php 15 -
+/about/function.php 1 -
+/wp-content/themes/spikes/include/lang_upload.php 1 -
+/alfa-rex1.php 2 -
+/files/ 5 binance.com
+/class-wp-cmd.php 3 -
+/blkfqnikz.php 1 -
+/store/installer.php 2 www.google.com
+/wp-content/themes/rocky-theme/include/lang_upload.php 1 -
+/assets/admin/plugins/elfinder/connectors/php/connector.php 1 -
+/cron.php 5 -
+/vygmo.php 1 -
+/wp-content/themes/kadence/functions.php 1 -
+/wp-content/radio.php 1 -
+/option-old.php 1 -
+/wp-content/plugins/super-interactive-maps/css/sim-wp-admin.css 1 -
+/array_splice.php 1 -
+/wp-includes/js/jquery/jquery.js 12 -
+/embed.php 4 -
+/wp-confiq.php 1 -
+/dirs.php 1 -
+/gncfqygn.php 1 -
+/img/icon-logo-red.svg 8 https://tyrautomation.com/
+/_profiler/phpinfo 3 -
+/config.inc.php 1 -
+/class.wp-styles.php 1 -
+/ovasrsduh.php 1 -
+/wp-content/plugins/wp-jobsearch/admin/css/admin.css 1 -
+/3.php 1 -
+/2017/installer.php 2 www.google.com
+/files.php 5 -
+/lang-load-role.php 1 -
+/siteindex.php 1 -
+/credits.php 2 -
+/wp-includes/ID3/index.php 2 -
+/wp-conflg.php 3 -
+/bidlwukh.php 1 -
+/assets/plugins/elfinder/connectors/php/connector.php 1 -
+/internet.php 1 -
+//wp2/wp-includes/wlwmanifest.xml 4 -
+/old/installer.php 2 www.google.com
+/wp-content/plugins/superstorefinder-wp/css/ssf-wp-admin.css 1 -
+//2018/wp-includes/wlwmanifest.xml 2 -
+/class-wp-image-editor-gd-cron.php 1 -
+/post-data.php 1 -
+/ovazyyjxw.php 1 -
+/bs2.php 1 -
+/wp-content/plugins/wp-automatic/css/wp-automatic.css 2 -
+/FYbLA.php 1 -
+/wp-content/plugins/zm-ajax-login-register/readme.txt 1 -
+/alfa-shell-v4.1-tesla-decoded.php 1 -
+/k.php 1 -
+/conf_upload.php 7 -
+/wp-content/themes/seotheme/mar.php 14 -
+/ovarrnomh.php 1 -
+/class-flitert.php 1 -
+/NEW/installer.php 2 www.google.com
+/wp-admin/css/about.php 15 -
+/2020/installer.php 2 www.google.com
+/wp-content/plugins/videowhisper-live-streaming-integration/readme.txt 1 -
+/wp-content/plugins/hellopress/wp_filemanager.php 6 -
+/wp-content/themes/wplms/style.css 1 -
+/lock360.php 1 -
+/wp-includes/style-engine/about.php 15 -
+/ajax-actions.php 14 -
+/cropper.php 1 -
+/class-wp-signdown.php 1 -
+/class-IXR-encryption.php 4 -
+/wp-content/plugins/nd-donations/readme.txt 1 -
+/class-wp-session-href.php 1 -
+/bak.php 7 -
+/ds.php 5 -
+/lepiatan.php 1 -
+/image-import.php 1 -
+/wp-content/themes/theme-deejay/include/lang_upload.php 1 -
+/pki-validationabout.php 1 -
+/wp-content/plugins/js-support-ticket/readme.txt 2 -
+/lrf6hGDvaKn.php 1 -
+/a.php 1 -
+/wp-content/plugins/shortcode-addons/readme.txt 1 -
+//cms/wp-includes/wlwmanifest.xml 4 -
+/admin/view/javascript/common.js 1 -
+/new 2 -
+/lo.php 1 -
+/davoeqyv.php 1 -
+/cong.php 6 -
+/goat1.php 1 -
+/blog.php7 7 -
+/vp.php 1 -
+/83064.php 6 -
+//wp/wp-includes/wlwmanifest.xml 4 -
+/wp-links-opml.php 1 -
+/class-ftps.php 1 -
+/install.php 4 -
+/r57.php 1 -
+/2.php 2 -
+/wp-admin/js/index.php 1 -
+/wp-signup.php 1 -
+/transjule.php 1 -
+/OK.php 4 -
+/wp-content/plugins/revslider/includes/external/page/index.php 1 -
+/security.txt 1 http://www.tyrautomation.com/security.txt
+/wp-cli.php 1 -
+/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php 2 -
+/nHqCFGf.php 1 -
+/.well-known/acme-challenge/file 1 -
+/wp-content/autoload_classmap.php 1 -
+/ot_shipping.php 1 -
+/plugins-dist 1 -
+/vendor/phpunit/phpunit/build.xml 1 -
+/wp-admin/css/colors/blue/xmrlpc.php 14 -
+/menu.php 2 -
+/iu.php 1 -
+/wp-content/plugins/wp-user-avatar/changelog.txt 1 -
+/c99.php 4 -
+/f35.php 4 -
+/.well-known/pki-validation/about.php 14 -
+/wp-content/themes/seotheme/db.php 14 -
+/dropdown.php 23 -
+/abruzi.php 1 -
+/site/installer.php 2 www.google.com
+/cry.php 1 -
+/wp-admin/install.php 7 http://tyrautomation.com/wp-admin/install.php
+/wp-login.php 1 -
+//site/wp-includes/wlwmanifest.xml 4 -
+/components/com_acym/controllers/index.html%20 1 -
+/global.php 6 -
+/123.php 3 -
+/12.php 4 -
+/track/ 1 -
+/validation_result.php 1 -
+/newsr.php 1 -
+/wp-content/plugins/forminator/readme.txt 1 -
+/vilollui.php 1 -
+/wp-content/plugins/pwnd/as.php 1 -
+/site/wp-admin/install.php 2 -
+/wp-content/themes/listingo/js/listingo_callbacks.js 1 -
+/7.php 1 -
+/alfa-rex.php7 22 -
+/test/wp-admin/install.php 4 -
+/about.php 20 -
+/wql.php 1 -
+/wp-content/themes/statfort/include/lang_upload.php 1 -
+/spl-autoload-compat-get.php 1 -
+/geju.php 2 -
+/wp-content/plugins/backup-backup/readme.txt 1 -
+/wp-admin/network/cloud.php 14 -
+/alfanew.php7 22 -
+/wp-content/plugins/json-api-user/readme.txt 1 -
+/wp-content/plugins/nd-learning/readme.txt 1 -
+/wp-admin/css/colors/cloud.php 14 -
+/wp-trackback.php 2 -
+/info.php 2 -
+/e69ovfsr.php 5 -
+/wp-content/themes/statfort-new/include/lang_upload.php 1 -
+/wp-admin/css/index.php 15 -
+/s.php 1 -
+/hTeBvRQMJqa.php 1 -
+/wp-comments-post.php 1 -
+/gebase.php 6 -
+/wp-content/themes/churchlife/include/lang_upload.php 1 -
+/wp-includes/Text/about.php 14 -
+/cms/wp-admin/install.php 2 -
+/wordpress/wp-includes/css/buttons.css 1 -
+/configs.php 1 -
+/alfanew.php 21 -
+/radio.php 4 -
+/admin 1 -
+/input.php 2 -
+/plugins/elfinder/connectors/php/connector.php 1 -
+/upH.php 1 -
+/rnwhotvt.php 1 -
+/wp-content/plugins/formcraft/file-upload/server/content/upload.php 1 -
+/query-standard-post.php 1 -
+/admin-post.php 15 -
+/atomlib.php 3 -
+/f.php 5 -
+/conf-php 1 -
+/checkbox-comment_view.php 1 -
+/wp-content/plugins/image-hover-effects-ultimate/readme.txt 1 -
+/tawsutxc.php 1 -
+/wp-includes/widgets/about.php 14 -
+/asasx.php 7 -
+/hFzVZedj3qf.php 1 -
+/wp-content/plugins/armember/js/arm_widgets_js.js 1 -
+/jindex.php 1 -
+/pwnd.php 1 -
+/wp-content/plugins/wp-time-capsule/readme.txt 2 -
+/wp/wp-admin/setup-config.php 2 -
+/1i7T63.php 1 -
+/style-css.php 1 -
+/fw.php 7 -
+/module.php 1 -
+/was-wp.php 1 -
+/xmlrpc.php 4 https://tyrautomation.com/xmlrpc.php
+/zcanp.php 1 -
+/forum/installer.php 2 www.google.com
+/wp 2 -
+/wp-admin/cloud.php 14 -
+/upgrade.php 1 -
+/equipe-background-570x536.php 1 -
+/wp-admin/maint/about.php 1 -
+/wp-content/themes/greyd_suite/style.css 1 -
+/js-settings.php 1 -
+/wp-content/plugins/Cache/Cache.php 14 -
+/alfa-rex.php 5 -
+/es_AR.l10n.php 1 -
+/about.php525 5 -
+/yellow.php 1 -
+/luf.php 1 -
+/sim.php 1 -
+/dxc.php 7 -
+/public/assets/plugins/plupload/examples/upload.php 1 -
+/Casper.php 6 -
+/lock.php 2 -
+/wsoyanzf.php 1 -
+/wp/wp-admin/install.php 4 -
+/nomox.php 1 -
+/admin.php 35 -
+/cache-compat.php 14 -
+/wp-admin.php 2 -
+/oldsite/wp-admin/install.php 2 -
+/wp-content/plugins/give/readme.txt 1 -
+/02.php 4 -
+/zm.php 1 -
+/css/xmrlpc.php 14 -
+/wp-content/plugins/wp-user-extra-fields/js/wpuef-configurator.js 1 -
+//wordpress/wp-includes/wlwmanifest.xml 4 -
+/hinfofuns.php 1 -
+/BIBIL0DAY.php 4 -
+/addslashes.php 7 -
+/GChtG.php 1 -
+/class-envato-market-github.php 1 -
+/images/xmrlpc.php 14 -
+/edit-comments.php 1 -
+/wp-content/plugins/fluid_forms/file-upload/server/php/index.php 1 -
+/layout_script_default.php 1 -
+/tmihnksg.php 1 -
+/hkvkjguw.php 7 -
+/xml.php 1 -
+/Cyb3r.php 1 -
+/screenshot_1.php 1 -
+//website/wp-includes/wlwmanifest.xml 4 -
+/fucixwya.php 7 -
+/wp-content/plugins/miniorange-malware-protection/readme.txt 1 -
+/updates.php 17 -
+/wp-crons.php 1 -
+/wp-content/themes/snapture/include/lang_upload.php 1 -
+/403.php 14 -
+/fied.php 3 -
+/fomVcETigXz.php 1 -
+/admin/ 1 -
+/luuf.php 1 -
+/.well-known/pki-validation/mariju.php 1 -
+/wp-mdbdz.php 1 -
+/wp-content/plugins/cleantalk-spam-protect/ 5 -
+/wp-scripts.php 1 -
+/wp-content/plugins/wp-mlm/readme.txt 1 -
+/wp-content/gallery/about.php 14 -
+/ovamgstpa.php 1 -
+/contentloader1.php 6 -
+/database.php 1 -
+/plugins/plupload/examples/upload.php 1 -
+/wp-content/plugins/litespeed-cache/readme.txt 1 -
+/shop/installer.php 2 www.google.com
+/ibkejxnu.php 1 -
+/aQzODIgoBr.php 7 -
+/nav.php 1 -
+/sx.php 1 -
+/2019/installer.php 2 www.google.com
+/wp-content/languages/about.php 15 -
+/wp-admin/css/colors/blue/cloud.php 14 -
+/aa.php 2 -
+/ethwwuzd.php 1 -
+/cnzcsfwm.php 7 -
+/as.php 7 -
+/wp-admin/includes/cloud.php 14 -
+/engine.php 1 -
+/wp-content/plugins/angwp/__%20UPDATES.txt 1 -
+/aves.php 1 -
+/shortcode.min.php 1 -
+/wp-content/themes/pridmag/db.php 14 -
+/rd.php 1 -
+/wp-content/themes/index.php 1 -
+/bfotLZx2zXO.php 1 -
+/wp-admin/network/xmrlpc.php 14 -
+/wp-content/plugins/front-end-editor/lib/aloha-editor/plugins/extra/draganddropfiles/demo/index.css 1 -
+/wp-content/plugins/formcraft/file-upload/server/php/index.php 1 -
+/wp-content/plugins/themegrill-demo-importer/readme.txt 1 -
+/wp-includes/blocks/about.php 15 -
+/wp-content/plugins/wp-photo-album-plus/changelog.txt 1 -
+/setup-config.php 1 -
+/ty.php 1 -
+/bypass.php7 4 -
+/fbxcrpyy.php 1 -
+/wp-content/plugins/sitemap-by-click5/readme.txt 1 -
+/ovavzjyly.php 1 -
+/admin/assets/plugins/plupload/examples/upload.php 1 -
+/2016/installer.php 2 www.google.com
+/cpabpkyk.php 1 -
+/ggfi.php 2 -
+/cw.php 1 -
+/ini.php 2 -
+/shop/wp-admin/setup-config.php 2 -
+/go.php 7 -
+/fm2.php 2 -
+/wp-content/updates.php 14 -
+/lv.php 2 -
+/config/secrets.yml 1 -
+/wp-content/plugins/nd-restaurant-reservations/readme.txt 1 -
+/blkcdojh.php 1 -
+/wp-content/plugins/easy-digital-downloads/readme.txt 1 -
+/gzak2w.php 1 -
+/pulht2j4.php 1 -
+/Admin-Author.php 1 -
+/wp-content/languages/index.php 1 -
+/plupload/examples/upload.php 1 -
+/blogs/wp-includes/css/buttons.css 1 -
+/catuploadcsv.php 7 -
+/berlin.php 14 -
+/wp-content/plugins/woo-product-table/readme.txt 1 -
+/wp-p.php7 14 -
+/GOD.php 6 -
+/class-php 6 -
+/wp-includes/IXR/index.php 1 -
+/wp-init.php 1 -
+/compat.php 1 -
+/cc.php 1 -
+/log403.php 1 -
+/swvhvgnq.php 1 -
+/wsanon.php 1 -
+/fckeditor/editor/filemanager/connectors/php/upload.php 1 -
+/LA.php 1 -
+/c.php 4 -
+/mar.php 1 -
+/wp-includes/images/about.php 15 -
+/vuln.php 1 -
+/wp-content/plugins/formcraft/file-upload/server/php/upload.php 1 -
+/class-wp-customize-new-menu-section-compiler.php 1 -
+/old/wp-admin/install.php 4 -
+/wp-includes/pomo/about.php 14 -
+/wp-content/plugins/capabilities-pro/readme.txt 1 -
+/colors.php 6 -
+/crot.php 1 -
+/ulpfbbpa.php 1 -
+/a.js 1 https://google.com
+/wp-admin/images/xmrlpc.php 15 -
+/TNT.php 1 -
+/wp-includes/ID3/about.php 14 -
+/zwso.php 3 -
+/wp-includes/customize/about.php 14 -
+/wp-includes/IXR/about.php 15 -
+/strenms.php 1 -
+/disagraeed.php 5 -
+/f33p7vij.php 1 -
+/default.php 2 -
+/wp-content/banners/about.php 14 -
+/bmlfvgdl.php 1 -
+/wp-admin/js/widgets/about.php7 14 -
+/themes/zMousse/otuz1.php 1 -
+/blkqvmih.php 1 -
+/wp-content/themes/soccer-theme/include/lang_upload.php 1 -
+/.well-known/about.php 14 -
+/alfa.php 3 -
+/inc.php 4 -
+/MYK4TJEfFvO.php 5 -
+/complete-order/ 1 -
+/ggft.php 1 -
+/wp-includes/SimplePie/about.php 15 -
+/404.php 6 -
+/cache-base.php 4 -
+/wp-content/plugins/charitable/CHANGELOG.md 1 -
+/yl10gohp.php 1 -
+/wp-content/themes/twenty/twenty.php 1 -
+/ovagtqhvi.php 1 -
+//news/wp-includes/wlwmanifest.xml 4 -
+/vcard.php 1 -
+/class-wp-rest-core.php 1 -
+/post_dump.php 1 -
+/p4.php 1 -
+/xleet-shell.php 1 -
+/wp-content/plugins/latepoint/readme.txt 1 -
+/wp-config-sample.php 1 -
+/luxx.php 1 -
+/backup/wp-admin/install.php 2 -
+/libraries/phpmailer/updates.php 14 -
+/class-mail.php 1 -
+/wp-content/plugins/dzs-zoomsounds/admin/admin.css 1 -
+/misc/ajax.js 1 -
+/wp-links.php 2 -
+/DEMO/installer.php 2 www.google.com
+/wp-content/plugins/startklar-elmentor-forms-extwidgets/readme.txt 1 -
+/QxczhicS52.php 1 -
+/wp-content/plugins/wp-conflg.php 16 -
+/ws.php7 14 -
+/wp-content/plugins/rss-feed-post-generator-echo/readme.txt 1 -
+/loco.php 1 -
+/wp-content/admin.php 1 -
+/wp-content/plugins/ht-mega-for-elementor/readme.txt 1 -
+/profile.php 1 -
+/lc5bkx6p.php 1 -
+/lx.php 1 -
+/Demo 2 www.google.com
+/classwithtostring.php 3 -
+/modules.php 1 -
+/120f9.php 1 -
+/parx.php 1 -
+/duotones.php 1 -
+//wp-includes/wlwmanifest.xml 4 -
+/class-wp-oembed-controller.php 1 -
+/lxqqabls.php 1 -
+/wp-admin 1 -
+/hehe.php 1 -
+/moon.php 2 -
+/NFXxUAA.php 4 -
+/help.php 6 -
+/upme-get-avatar.php 1 -
+/vjgtd8LW.php 1 -
+/jruiseaq.php 1 -
+/wp-content/plugins/learning-management-system/readme.txt 1 -
+/config.php 2 -
+/spin.php 1 -
+/e34nz9v6.php 1 -
+/OthioNDwMEK.php 6 -
+/ws.php 2 -
+/system_log.php 1 -
+/wp-contentt.php 2 -
+/.well-known/pki-validation/xmrlpc.php 14 -
+/wp-showdown.css.php 1 -
+/item.php 1 -
+/bek.php 1 -
+/wp-content/plugins/admin.php 1 -
+/wp-gasnuv.php 1 -
+/administrator/ 1 -
+/wso112233.php 2 -
+/web/wp-admin/install.php 2 -
+/akmila.php 1 -
+/sitemap_index.xml 2 -
+//2019/wp-includes/wlwmanifest.xml 4 -
+/shell.php 5 -
+/index/function.php 1 -
+/BLOG/installer.php 2 www.google.com
+/ebs.php 1 -
+/wp-content/plugins/e-signature/page-template/default/style.css 1 -
+/neko.php 1 -
+/ovadrazmk.php 1 -
+/adminer.php 1 -
+/wp-admin/setup-config.php 5 http://tyrautomation.com/wp-admin/setup-config.php
+/vaxs58gz.php 1 -
+/alfa1.php 1 -
+/eNtnKM.php 5 -
+/blog/installer.php 2 www.google.com
+/block-editor.php 1 -
+/wsoyanz.php 14 -
+/ebs.php7 14 -
+/Njima.php 6 -
+/function.php 1 -
+/idxv3.php 1 -
+/google.php 3 -
+/log404.php 1 -
+/administrator/components/com_jclassifiedsmanager/helpers/upload.php 1 -
+/wp-content/plugins/advanced-import/readme.txt 1 -
+/wp-header.php 1 -
+/wp-includes_function.php 1 -
+/oload_classmap.php 1 -
+/masshp.php 1 -
+/img/cloud.php 14 -
+/wp-content/themes/listingo/readme.txt 1 -
+/filefuns.php 1 -
+/img/about.php 14 -
+/wp-content/plugins/ait-csv-import-export/changelog.txt 1 -
+//test/wp-includes/wlwmanifest.xml 4 -
+/wp-content/plugins/1-flash-gallery/readme.txt 1 -
+/service.php 1 -
+/ovanzcury.php 1 -
+/classsmtps.php 6 -
+/fierzashell.php 1 -
+/afnew.php 1 -
+/img/flags_matrix.png 8 https://tyrautomation.com/
+/fitvymyp.php 1 -
+/about.php7 18 -
+//web/wp-includes/wlwmanifest.xml 4 -
+/ovalyoyzh.php 1 -
+/gecko-new.php 5 -
+/breess.php 1 -
+/wordpress/wp-admin/setup-config.php 2 -
+/wp-content/plugins/royal-elementor-addons/readme.txt 1 -
+/tiny.php 1 -
+/wp-content/plugins/chatbot-chatgpt/readme.txt 1 -
+/13.php 1 -
+/EWociX.php 1 -
+/uploader.php 1 -
+/js/html5shiv.min.js 9 -
+/archives.php 1 -
+/wp-content/plugins/dzs-zoomsounds/admin/upload.php 1 -
+/ab.php/0.php 2 -
+/ab1ux1ft.php 6 -
+/333139-1975TEAM.php 1 -
+/wp-content/plugins/aviary-image-editor-add-on-for-gravity-forms/includes/upload.php 1 -
+/wp-content/themes/aidreform/include/lang_upload.php 1 -
+/blog 2 -
+/wp-content/plugins/quiz-master-next/readme.txt 1 -
+/admin-bar.php 1 -
+/wp-content/plugins/vc-tabs/readme.txt 1 -
+/custom-background.php 1 -
+/NewFile.php 8 -
+/dashboard.php 1 -
+/wp-admin/css/colors/index.php 14 -
+/wp-sigunq.php 3 -
+/cmHBMXtq9s7.php 1 -
+/IDhrIlrLb.php 7 -
+/hroxw.php 1 -
+/doc.php 2 -
+/locale.php 2 -
+/wp-content/plugins/about.php 2 -
+/backup.php 4 -
+/wp-content/plugins/gutenkit-blocks-addon/readme.txt 1 -
+/vagvjnhd.php 1 -
+/1index.php 4 -
+/class-wp-widget-archives-wp.php 1 -
+/shop/wp-admin/install.php 4 -
+/assets/global/plugins/plupload/examples/upload.php 1 -
+/random_bytes_cyclone.php 1 -
+/STORE/installer.php 2 www.google.com
+/libraries/vendor/updates.php 14 -
+/ioxi02.php 1 -
+/.vscode/sftp.json 1 -
+/hyIPpxWDQ.php 4 -
+/wp-content/themes/twentythirteen/functions.php 1 -
+/vi7zt5ma.php 1 -
+/inputs.php 3 -
+/wp-content/plugins/ai-engine/readme.txt 1 -
+/site/wp-includes/css/buttons.css 1 -
+/Backup/installer.php 2 www.google.com
+/disagreed.php 6 -
+/images/about.php 14 -
+/epinyins.php 1 -
+/randkeyword.php 1 -
+/wordpress/xmlrpc.php 1 -
+/wp-content/plugins/simple-ads-manager/css/jslider.round.plastic.css 1 -
+/wp.php 3 -
+/Utility.php 1 -
+/SHOP/installer.php 2 www.google.com
+/wp-includes/about.php 15 -
+/edit-tags.php 1 -
+/abouts.php 1 -
+/bihnmimh.php 5 -
+/Alfa.php 4 -
+/wp-content/themes/soundblast/include/lang_upload.php 1 -
+/media/mainstream/all/fc2/2.js 1 -
+/aks.php 2 -
+/M1.php 6 -
+/robots.txt 78 -
+/wp-content/plugins/not/includes/about.php 14 -
+/ewywe1dg.php 7 -
+/wp-content/themes/alera/alpha.php 2 -
+/delpaths.php 7 -
+/admin.php7 6 -
+/wp-consar.php 15 -
+/wp-content/plugins/wp-copysafe-pdf/lib/uploadify/uploadify.css 2 -
+/wordpress/installer.php 2 www.google.com
+/insmod.php 1 -
+/wp-content/plugins/masterstudy-lms-learning-management-system/readme.txt 2 -
+/wp-ver.php 1 -
+/gebase.php69 6 -
+/wp/xmlrpc.php 1 -
+/admin/assets/global/plugins/plupload/examples/upload.php 1 -
+/wp-crom.php 1 -
+/wp-content/plugins/seoo/wsoyanz.php 14 -
+/indeex.php 1 -
+/root.php 2 -
+/59SIYtiUzh.php 1 -
+/extractable-loader-head.php 5 -
+/filemanager.php 1 -
+/gfwisone.php 1 -
+/xleet.php 9 -
+/wp-content/index.php 1 -
+/bussubmit.php 1 -
+/WP/installer.php 2 www.google.com
+/feeds.php 7 -
+/wp-content/plugins/ninja-forms/readme.txt 1 -
+/yanz.php 14 -
+/assets/plugins/plupload/examples/upload.php 1 -
+/ulc2.php 2 -
+/fox.php 5 -
+/comfunctions.php 1 -
+/wp-content/plugins/wp-automatic/changelog 2 -
+/ms-edit.php 1 -
+/error_log.php 1 -
+/Js.php 7 -
+/top.php 1 -
+/qw.php 1 -
+/al.php 4 -
+/class-bulk-skin.php 1 -
+/wp-content/themes/club-theme/include/lang_upload.php 1 -
+/userfuns.php 1 -
+/wp-content/plugins/nd-booking/readme.txt 1 -
+/wp-content/plugins/really-simple-ssl-pro/readme.txt 1 -
+/import-users-from-csv-with-meta-ajax-response.php 1 -
+/2012/installer.php 2 www.google.com
+/.well-known/content.php 1 -
+/w.php 1 -
+/ovapaywdq.php 1 -
+/ovarrweng.php 1 -
+/ova-tools.php 1 -
+/xmrlpc.php 16 -
+/wp-content/themes/bolster-theme/include/lang_upload.php 1 -
+/wp-includes/install.php 2 -
+/php 1 -
+/class-wp-dxqJeZ.php 1 -
+/pqirkhej.php 1 -
+/ae.php 7 -
+/.well-known/traffic-advice 2 -
+/fex.php 1 -
+/th3_err0r.php 1 -
+/wp-admin/images/about.php 14 -
+/wp-2019.php 1 -
+/Services/ 1 -
+/class-wp-pagebuilders-QhyRP8.php 1 -
+/str_compare.php 1 -
+/aleXus.php 4 -
+/wp-content/plugins/jupiterx-core/readme.txt 1 -
+/news.php 3 -
+//shop/wp-includes/wlwmanifest.xml 4 -
+/RxRpwnuzbzk.php 1 -
+/wp-admin/css/colors/coffee/cloud.php 14 -
+/disagrsod.php 5 -
+/libraries/legacy/updates.php 14 -
+/wp-content/themes/kingclub-theme/include/lang_upload.php 1 -
+/wp-content/plugins/wpgateway/css/style.css 1 -
+/wp-content/plugins/tatsu/changelog.md 1 -
+/wp-admin/dropdown.php 14 -
+/maps_tokenizejavascript.php 1 -
+//media/wp-includes/wlwmanifest.xml 2 -
+/class-wp-rest-report.php 1 -
+/rafa.php 1 -
+/jcnwnetp.php 1 -
+/wp-includes/Requests/Text/admin.php 14 -
+/wp-booter.php 1 -
+/nddapsqq.php 1 -
+/1.php7 7 -
+/wp-includes/wp-load.php 1 -
+/iR7SzrsOUEP.php 4 -
+/sitemaps.xml 2 -
+/jpg.php 1 -
+/update.php 2 -
+/leaf.php 1 -
+/uday.php 1 -
+/wp-content/plugins/instawp-connect/readme.txt 3 -
+/class-walker-comment-beta.php 4 -
+/favicon.php 4 -
+/uploads/ 5 binance.com
+/wp-ok.php 1 -
+/alfaindex.php 1 -
+/wp-admin/xmrlpc.php 14 -
+/ovacsaxcv.php 1 -
+/ovaoeqbwm.php 1 -
+/xlewtv.php 1 -
+/defaults.php 5 -
+/wp-includes/css/buttons.css 3 -
+/blog.php 9 -
+/class-custom-header.php 1 -
+/html5shiv.min.js 1 -
+/wp-content/plugins/emails-verification-for-woocommerce/readme.txt 1 -
+/buy.php 2 -
+/word.php 3 -
+//wp1/wp-includes/wlwmanifest.xml 4 -
+/wp-content/plugins/alphabetic-pagination/readme.txt 1 -
+/class.api.php 1 -
+/getid3-core.php 5 -
+/class-wp-admin.php 1 -
+/ovabqvywy.php 1 -
+/hoot.php 7 -
+/wp-content/plugins/seoplugins/db.php 14 -
+/ffAA531.php 1 -
+/ovaylwwsg.php 1 -
+/h0110w4y.php 1 -
+/room.php 1 -
+/y.php 3 -
+/xBrain.php 1 -
+/wp-content/plugins/ulisting/readme.txt 1 -
+/wp-content/themes/workreap/style.css 1 -
+/wso.php 2 -
+/wp-content/themes/astra/inc/ki1k.php 1 -
+/wxo.php 2 -
+/wp-content/plugins/mstore-api/readme.txt 2 -
+/ovazruvbm.php 1 -
+/WORDPRESS/installer.php 2 www.google.com
+/license.php 1 -
+/humans.txt 1 http://www.tyrautomation.com/humans.txt
+/wp-content/themes/onelife/include/lang_upload.php 1 -
+/Jcrop.php 1 -
+/u2.php 1 -
+/bldycvxs.php 1 -
+/suit5y.php 1 -
+/login/ 2 -
+/wp/wp-includes/css/buttons.css 1 -
+/fond.php 1 -
+/wp-content/plugins/n-media-woocommerce-checkout-fields/readme.txt 1 -
+/class-walker-category-dropdown-class.php 4 -
+/wp-admin/ajax-actions.php 14 -
+/edit-links.php 1 -
+/version.php 1 -
+/class-wp-customize-selective-refresh-condition.php 1 -
+/b3bfpo01.php 1 -
+/blkhfvco.php 1 -
+/utf8_wp.php 1 -
+/wp-content/plugins/wp-file-manager/readme.txt 1 -
+/xkzeslks.php 1 -
+/contents.php 1 -
+/server.php 1 -
+/bnv3srkv.php 1 -
+/ovaxveevi.php 1 -
+/cJLGqzB.php 7 -
+/ms-files.php 1 -
+/chosen 1 -
+/ovaydfxrl.php 1 -
+/img/icon-logo.svg 8 https://tyrautomation.com/
+/widgets.php 1 -
+/theme-previews-string.php 1 -
+/p0wny.php 1 -
+/fgertreyersd.php 1 -
+/add_actualites.php 4 -
+/wp-content/plugins/woocommerce-payments/readme.txt 1 -
+//generator/data/generator.conf 1 http://tyrautomation.com/generator/data/generator.conf
+/class-IXR-base64-view.php 4 -
+/rgnoitvw.php 1 -
+/wp-vmmks.php 1 -
+/wp-content/themes/oceanwp/functions.php 1 -
+/zneyhyea.php 1 -
+/wp-includes/SimplePie/index.php 1 -
+/wp-content/plugins/import-xml-feed/readme.txt 1 -
+/init.php 1 -
+/wp-content/themes/twentytwenty/functions.php 1 -
+/hgsc6PdEzZV.php 1 -
+/dsmwdfap.php 1 -
+/shell20211028.php 1 -
+/zamzz.php 1 -
+/alfa-rex2.php7 14 -
+/shimo.php 1 -
+/RxRzhwix.php 1 -
+/essexec.php 4 -
+/wp-content/db-cache.php 1 -
+/ab.php 1 -
+/wp-content/plugins/woo-refund-and-exchange-lite/readme.txt 1 -
+/sites/default/files/ 5 binance.com
+/wp-content/themes/westand/include/lang_upload.php 1 -
+/Core32.php 1 -
+/wp-content/plugins/wp-post-author/readme.txt 1 -
+/ivcquuxu.php 1 -
+/edit.php 5 -
+/.well-known/index.php 1 -
+/wp-seo.php 1 -
+/wp-content/plugins/iwp-client/readme.txt 1 -
+/test/wp-admin/setup-config.php 2 -
+/adminfuns.php 1 -
+/.well-known/security.txt 1 http://www.tyrautomation.com/.well-known/security.txt
+/bala.php 1 -
+/csv.php 4 -
+/mart.php 1 -
+/wp-content/upgrade-temp-backup/about.php 14 -
+/forms.inc.php 1 -
+/cloud.php 19 -
+/ovaoodnpe.php 1 -
+/simple.php 4 -
+/class-wp-media-list-table-session.php 1 -
+/xzingh.php 1 -
+/wp-content/plugins/edwiser-bridge/readme.txt 1 -
+/alfanew2.php7 14 -
+/wp-info.php 1 -
+/wp-content/plugins/bertha-ai-free/readme.txt 1 -
+/media/system/js/core.js 13 http://tyrautomation.com/media/system/js/core.js
+/class-wp-font-face-resolver.php 1 -
+/zwaspp0xZikos1223.php 1 -
+/.well-known/acme-challenge/index.php 1 -
+/wp-configs.php 2 -
+/admin-header.php 1 -
+/DxHhVcy2bmJ.php 7 -
+/class-smart.php 1 -
+/ico.php 1 -
+/chtmlfuns.php 1 -
+/fosil.php 1 -
+/wp-content/plugins/wp-live-chat-support-pro/css/wplc_styles_pro.css 1 -
+/chosen.php 7 -
+/class-wp-session-json.php 1 -
+/sitemap.txt 4 -
+/adminshell.php 1 -
+/class.wp-styles-get.php 1 -
+/bv7IKQi2H1B.php 1 -
+/a188dd9ce9cc0005a28c4dd9171390fd-bundle.js 2 -
+/indosec.php 1 -
+/wp-mail.php 1 -
+/wp-content/plugins/ubh/1.php 2 -
+/multi.php 1 -
+/contact.php 1 -
+/gel4y.php 1 -
+/wp-content/blogs.dir/about.php 14 -
+/feed-rss2-queue.php 6 -
+/p21bFQV8sZD.php 1 -
+/aged.php 1 -
+/wordpress 2 -
+/amaxx.php 5 -
+/themes.php 3 -
+/track/tracker.php 1 -
+/media.php 1 -
+/dup-installer/main.installer.php 2 http://tyrautomation.com/dup-installer/main.installer.php
+/wp-admin/repeater.php 14 -
+/blkawjvc.php 1 -
+/kwggvpup.php 1 -
+/config.bak.php 1 -
+/wp-admin/images/index.php 15 -
+/wp-includes.bak/html-api/about.php 14 -
+/wp-content/plugins/wp-upg/readme.txt 1 -
+/wp-content/cong.php 1 -
+/headerg.php 5 -
+/blog/wp-admin/install.php 4 -
+/class-wp-post-link.php 1 -
+/wp-content/plugins/booking-calendar/readme.txt 1 -
+/2018/installer.php 2 www.google.com
+/class-wp-get.php 1 -
+/wp-content/plugins/Tevolution/tmplconnector/monetize/templatic-custom_fields/css/jquery.lightbox-0.5.css 1 -
+/blogs.php 1 -
+/wp-content/plugins/rencontre/readme.txt 1 -
+/wp-content/themes/faith-theme/include/lang_upload.php 1 -
+/assets/admin/plugins/plupload/examples/upload.php 1 -
+/ovarzpfnh.php 1 -
+/rangma.php 1 -
+/testing 2 -
+/blog/wp-admin/setup-config.php 2 -
+/wp-content/plugins/user-verification/readme.txt 1 -
+/wp-content/plugins/keydatas/readme.txt 1 -
+/hppilkhl.php 1 -
+/wp-admin/css/ 5 binance.com
+/wp-admin/css/colors/xmrlpc.php 14 -
+/class-wp-pagebuilders-pS1Xcu.php 1 -
+/wp-casper.php 1 -
+/curl.php 5 -
+/wp-content/plugins/dsp_dating/wpdating-gallery/lib/server/php/index.php 1 -
+/block-bindings.php 8 -
+/class-config.php 1 -
+/class-snoopi.php 1 -
+/wp-admin/user/xmrlpc.php 14 -
+/class-pop.php 1 -
+/wander.php 1 -
+/wp-content/plugins/phppoet-checkout-fields/readme.txt 1 -
+/2010/installer.php 2 www.google.com
+/f0x.php 1 -
+/Mhbgf.php 1 -
+/infi.php 1 -
+/phpinfo 1 -
+/class-wp-page-mvb2yr.php 1 -
+/5173e.php 6 -
+/wp-content/plugins/kadence-blocks/readme.txt 1 -
+/ckyocyyp.php 1 -
+/class-IXR-client-method.php 1 -
+/gw2l3nD1obM.php 1 -
+/pgs.php 1 -
+/mini.php 1 -
+/issue.php 1 -
+/bs1.php 1 -
+/wp-content/plugins/index.php 1 -
+/wp-content/plugins/yith-woocommerce-gift-cards-premium/readme.txt 1 -
+/FORUM/installer.php 2 www.google.com
+/class-wp-update.php 1 -
+/dedbs.php 1 -
+/wp-p.php 1 -
+/content.php 21 -
+/contact_tpl.php 6 -
+/smile.php 1 -
+/wp-content/plugins/really-simple-ssl-pro-multisite/readme.txt 1 -
+/media-new.php 1 -
+/wp-admin/css/colors/coffee/xmrlpc.php 14 -
+/class-wp-font-collection.php 1 -
+/haxor.php 1 -
+/mail.php 3 -
+/admin/elfinder/src/connectors/php/connector.php 1 -
+/index.php 73 -
+/img/xmrlpc.php 14 -
+/variant_xor.php 1 -
+/wp-content/plugins/woocommerce-simple-registration/readme.txt 1 -
+/wp-content/plugins/really-simple-ssl/readme.txt 1 -
+/wp-includes/ID3/admin.php 1 -
+/wp-includes/autoload_classmap.php 1 -
+/funny.php 1 -
+/wp-index.php 2 -
+/F0x.php 1 -
+/beence.php 7 -
+/Marvins.php 1 -
+/bypass.php 7 -
+/2014/installer.php 2 www.google.com
+/jp.php 1 -
+/Tyrautomation 2 www.google.com
+/goods.php 2 -
+/home 2 -
+/wp-content/plugins/zendrop-dropshipping-and-fulfillment/readme.txt 1 -
+/omar.php 1 -
+/class_api.php 2 -
+/wp-content/about.php 14 -
+/com_search.php 1 -
+/twvbljnt.php 1 -
+/x.php 2 -
+/wp-content/plugins/miniorange-2-factor-authentication/readme.txt 1 -
+/admin-footer.php 1 -
+/random_cyclone.php 1 -
+/404.php123123 3 -
+/common-bundle.js 2 -
+/wp-content/repeater.php 14 -
+/system.php 2 -
+/news_parser.class.php 1 -
+/wp-content/plugins/seoplugins/mar.php 14 -
+/wp-comments-blogs.php 1 -
+/jpuip5oe.php 1 -
+/plugins-dist.php 1 -
+/shellv3.php 1 -
+/gely.php 1 -
+/wp-admin/includes/xmrlpc.php 14 -
+/24.php 5 -
+/style_upload.php 1 -
+/ads.txt 10 -
+/home/installer.php 2 www.google.com
+/ovajfzifl.php 1 -
+/wp-admin/css/colors/blue/index.php 1 -
+/wp-content/plugins/wp-pinterest-automatic/changelog 1 -
+/functions.php 5 -
+/wp-content/plugins/membership-for-woocommerce/readme.txt 1 -
+/1337.php 1 -
+/aaa.php 8 -
+/wp-content/themes/aahana/json.php 14 -
+/otuz1.php 1 -
+/new-index.php 1 -
+/w4xu6p6a.php 1 -
+/wp-content/plugins/activedemand/readme.txt 1 -
+/exif.php 4 -
+/wp-content/plugins/login-as-customer-or-user/readme.txt 1 -
+/.well-known/pki-validation/cloud.php 14 -
+/mailer.php 1 -
+/wp-admin/wp-admin.php 2 -
+/index.html 1 -
+/cljntmcz.php 7 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 25 first Hits must be first (order not required for others)
+BEGIN_VISITOR 374
+201.141.22.17 16 207 39443434 20241229002947
+89.47.161.237 14 14 94045 20241227194527
+89.47.161.229 12 12 80610 20241231125039
+89.47.163.216 10 10 67181 20241228021730
+109.235.67.253 10 10 67188 20241222071454
+212.24.99.35 10 10 67188 20241226231422
+195.181.243.11 10 10 67175 20241230112044
+92.255.85.164 10 10 231200 20241226202135
+89.47.162.206 10 10 67188 20241229092124
+176.223.141.62 8 8 53740 20241215155916
+212.24.107.241 8 8 53746 20241230220812
+185.147.125.24 8 8 184960 20241227005713
+212.24.110.22 8 8 53740 20241214162109
+176.223.132.156 6 6 40305 20241231070326
+176.223.130.211 6 6 40311 20241229171347
+91.246.41.166 6 6 40200 20241231051138
+115.231.78.12 6 10 173392 20241225205153
+195.181.242.86 6 6 40305 20241220024448
+80.85.246.140 6 6 40200 20241222054705
+91.201.115.242 4 4 26800 20241225000714
+94.176.239.43 4 4 26870 20241209192347
+77.238.225.41 4 4 26814 20241218165249
+80.85.245.187 4 4 26800 20241212103719
+176.223.132.213 4 4 26870 20241218103441
+80.85.245.128 4 4 26800 20241223000856
+94.176.235.106 2 2 13435 20241223012405
+23.146.184.102 1 1 23120 20241222090411
+199.244.88.225 1 1 6700 20241219050256
+93.123.109.251 2 2 46240 20241217075217
+165.232.191.48 1 2 31776 20241201092739
+43.153.123.3 2 2 13404 20241231171516
+5.161.118.255 1 4 108368 20241213024155
+23.94.243.92 2 2 11836 20241217155835
+170.106.181.163 1 1 6704 20241227210305
+167.71.4.251 1 2 31783 20241222093539
+87.236.176.186 1 1 6700 20241220211645
+170.106.148.137 1 1 6704 20241212091814
+93.158.91.13 1 2 31776 20241214214822
+139.59.65.166 1 1 6704 20241212113318
+135.148.195.6 1 1 6700 20241224075001
+43.134.142.8 1 1 6700 20241228033001
+198.245.77.171 0 1 184572 
+199.244.88.223 1 1 6700 20241204230313
+43.130.3.122 1 1 6704 20241202092036
+124.70.203.191 1 1 6710 20241216130201
+77.74.177.118 1 1 6700 20241227161549
+62.133.61.55 2 2 11834 20241211221622
+45.133.5.197 1 1 5917 20241223033100
+135.148.195.16 1 1 6700 20241204032913
+80.85.247.231 2 2 13400 20241201153055
+45.95.243.98 1 1 5917 20241225161505
+181.214.107.183 3 3 17755 20241213201143
+43.135.182.43 1 1 6700 20241224151647
+185.147.125.18 2 2 46240 20241208054342
+170.106.143.6 1 1 6710 20241229235407
+209.127.107.246 0 1 293673 
+156.255.21.93 1 1 6704 20241213095705
+43.159.141.150 1 1 6704 20241216060110
+188.143.244.135 1 1 6700 20241231003533
+20.204.146.171 1 1 757 20241214063721
+95.164.156.12 0 1 25076 
+170.106.110.146 1 1 6700 20241215233107
+44.244.133.45 1 2 48196 20241206232954
+45.55.133.199 1 2 31783 20241223090824
+193.186.4.250 1 1 5934 20241217151524
+43.155.183.138 1 1 6700 20241230185050
+159.203.46.104 1 2 31776 20241203074427
+62.141.44.236 1 1 6700 20241224083231
+13.52.248.202 1 1 6700 20241214020630
+154.53.164.225 2 2 11836 20241206132453
+104.131.87.186 2 2 1514 20241222133533
+43.153.123.4 2 2 13400 20241227014528
+43.128.100.220 2 2 13411 20241230061740
+204.137.14.105 1 1 5917 20241212232321
+43.153.76.247 1 1 6700 20241215094850
+54.88.179.33 3 3 69376 20241209181659
+43.135.172.89 1 1 6700 20241220213154
+114.96.103.33 2 2 13410 20241217030121
+203.33.203.148 3 3 20108 20241231093620
+142.93.219.11 1 2 31776 20241215094651
+43.153.87.54 1 1 6700 20241205210242
+199.45.154.140 1 2 31776 20241223080646
+135.148.195.15 0 2 50152 
+209.127.109.210 1 1 6700 20241228204511
+49.51.36.179 1 1 6700 20241223001301
+92.118.39.244 1 1 6710 20241219110504
+94.156.248.42 1 1 23120 20241212102911
+69.160.160.61 1 24 3969224 20241218005157
+43.130.9.111 1 1 6700 20241222085808
+136.143.176.64 2 2 13408 20241211072107
+142.93.54.131 1 2 31776 20241217090026
+43.159.149.216 1 1 6704 20241204120825
+150.109.13.194 1 1 6700 20241222225048
+213.21.228.2 1 1 5917 20241215124845
+49.7.227.204 1 1 6704 20241202223123
+182.42.111.156 3 3 20104 20241227111444
+181.214.218.182 2 2 46240 20241218135811
+185.220.101.105 1 1 6700 20241217221932
+93.158.90.72 1 1 6700 20241205092157
+43.152.72.247 1 1 6704 20241204181129
+49.51.253.83 1 1 6704 20241228223624
+43.153.74.75 1 1 6704 20241210002929
+123.245.84.210 1 1 6700 20241209174747
+60.188.57.0 1 1 6704 20241221200421
+147.185.132.37 1 1 23120 20241213171739
+185.7.214.130 2 2 46240 20241210102509
+212.56.40.215 1 1 6700 20241211003101
+49.51.72.76 1 1 6700 20241226024940
+93.158.90.43 1 1 6700 20241231171644
+194.38.23.16 1 1 23151 20241209064514
+52.53.202.63 1 1 6700 20241228024821
+52.53.239.63 1 1 6700 20241220150720
+43.135.144.81 1 1 6704 20241211102020
+43.157.22.57 1 1 6700 20241222234424
+207.244.119.135 1 1 5917 20241212003331
+89.22.233.113 2 2 13400 20241216154552
+173.212.240.93 2 2 13407 20241211104045
+91.236.248.49 1 1 23120 20241227140852
+185.104.218.81 3 3 17753 20241221233829
+43.130.57.76 1 1 6700 20241218065005
+49.51.245.241 1 1 6700 20241225055434
+43.135.142.37 1 1 6700 20241201151806
+43.153.216.189 1 1 6704 20241204002256
+149.202.65.95 1 3 97553 20241225085820
+80.85.245.37 4 4 26800 20241216051634
+111.172.249.49 1 1 6700 20241228230821
+45.139.67.158 0 1 5035 
+43.156.202.34 2 2 13408 20241224213459
+196.196.53.133 2 2 46240 20241219024632
+102.213.84.243 2 2 13400 20241201065946
+80.85.246.144 4 4 26800 20241225192112
+43.135.148.92 1 1 6700 20241205025524
+170.106.140.110 1 1 6704 20241213111316
+192.104.34.34 1 1 23136 20241204214249
+43.159.145.149 1 1 6700 20241208214114
+181.214.58.74 3 3 69360 20241217125055
+85.239.59.72 4 4 23670 20241213161057
+43.153.10.83 1 1 6704 20241228093240
+123.160.223.72 1 1 6700 20241209092715
+177.222.114.37 0 1 293673 
+117.33.163.216 1 1 6700 20241215070454
+124.226.222.66 1 1 6700 20241217165343
+191.102.162.164 0 1 5035 
+46.101.75.235 1 2 31776 20241229071350
+170.106.167.214 1 1 6700 20241205041414
+43.128.100.206 1 1 6704 20241207185137
+43.153.107.22 1 1 6704 20241207010853
+87.236.176.20 1 1 6700 20241209100438
+43.135.133.241 1 1 6700 20241226031354
+212.102.33.206 1 1 6700 20241218064911
+43.159.132.207 1 1 6700 20241231090940
+200.68.186.164 3 13 3291784 20241221123137
+185.220.101.168 1 1 5917 20241212232323
+170.106.180.246 1 1 6710 20241208123915
+27.124.45.118 2 2 46256 20241206075639
+35.171.129.224 1 1 6700 20241225031133
+185.247.137.25 0 2 50152 
+43.135.186.135 1 1 6700 20241204084148
+167.94.146.59 1 2 31776 20241208234649
+43.153.10.13 1 1 6704 20241222032336
+43.159.138.217 1 1 6704 20241223204828
+217.160.202.182 1 1 6700 20241231045702
+150.109.16.20 2 2 13400 20241209145654
+205.210.31.96 1 1 23120 20241211074830
+191.102.174.55 1 1 6700 20241231230621
+144.217.135.182 4 4 69639 20241219214519
+223.15.245.170 1 1 6700 20241230221826
+43.157.148.38 1 1 6700 20241225035910
+87.236.176.202 0 1 25076 
+167.94.138.183 1 2 31776 20241227091642
+124.236.100.56 3 3 20100 20241226025132
+85.215.243.210 1 1 6704 20241218092318
+140.245.57.232 1 1 6700 20241203200356
+147.182.163.100 1 2 31776 20241225074727
+43.133.91.48 1 1 6704 20241224085536
+93.100.151.198 2 2 46240 20241228005207
+164.92.191.239 1 2 31776 20241231091556
+113.141.91.58 1 1 6700 20241223151140
+89.169.33.220 1 1 6707 20241212021339
+75.127.5.110 2 2 11836 20241212003332
+87.249.132.185 2 2 46240 20241225195648
+93.158.91.11 1 2 31776 20241227124357
+35.202.190.135 1 1 6700 20241203150247
+137.184.164.247 1 2 31776 20241201083142
+45.139.66.189 0 1 25076 
+134.209.89.167 1 2 31776 20241228221235
+64.227.7.195 1 2 31776 20241215113628
+173.239.196.175 1 1 5917 20241227105317
+154.53.165.116 3 3 17753 20241226174159
+34.138.240.168 2 2 46240 20241230110611
+139.59.177.211 1 1 6700 20241216103156
+34.27.67.32 2 2 11853 20241214113959
+123.160.223.74 3 7 226889 20241226171716
+221.229.106.25 1 1 6704 20241224033635
+199.45.155.110 1 2 31776 20241225105239
+54.193.57.39 1 1 6700 20241207013836
+212.118.43.65 4 4 26800 20241226172822
+94.103.93.19 2 2 13400 20241206015130
+138.199.36.242 2 2 46240 20241213185111
+182.42.110.255 2 2 13408 20241210113210
+51.159.30.40 1 1 6700 20241230005934
+170.106.152.218 1 1 6704 20241215165528
+43.134.170.46 1 1 6700 20241210090346
+43.163.8.36 1 1 6704 20241219014149
+43.153.12.58 2 2 13404 20241220023942
+45.133.5.206 1 1 5917 20241223033101
+132.255.133.223 1 1 6700 20241228010809
+129.226.213.145 1 1 6704 20241210193543
+43.157.201.184 1 1 6700 20241224025419
+77.74.177.114 1 1 6700 20241213171721
+87.236.176.90 1 1 6710 20241220221306
+31.171.155.11 2 2 46240 20241214153744
+195.2.81.171 2 2 13400 20241213144437
+159.223.236.31 1 2 31776 20241221083545
+43.135.142.7 3 3 20104 20241216123310
+195.181.242.53 4 4 26870 20241214044247
+144.126.201.20 1 2 31780 20241203061419
+143.110.152.195 1 1 5919 20241203213238
+35.238.230.153 4 27 3989331 20241229082012
+182.43.70.143 2 2 13410 20241209053256
+43.135.138.128 1 1 6704 20241211074703
+180.102.134.69 1 1 6700 20241214015936
+37.19.223.107 2 2 46240 20241214114507
+13.53.235.28 1 1 6700 20241212114224
+49.51.183.84 1 1 6700 20241220092708
+23.236.49.55 1 1 6700 20241228161905
+98.159.39.11 1 1 5917 20241209200123
+195.90.221.76 1 1 6700 20241217100906
+62.133.61.61 4 4 23668 20241223070550
+43.166.1.243 1 1 6704 20241226190404
+42.83.147.55 1 1 6700 20241225103800
+43.159.135.203 1 1 6704 20241216195154
+45.55.52.192 1 2 31776 20241227091019
+43.134.141.244 1 1 6710 20241209061945
+91.201.115.174 4 4 26800 20241227172015
+125.94.144.102 1 1 6700 20241211032059
+43.130.47.33 2 2 13404 20241222235401
+124.225.164.130 1 1 6704 20241204055616
+199.45.154.144 1 2 31780 20241215025054
+193.186.4.213 1 1 5934 20241220142356
+43.159.63.75 1 1 6700 20241226021259
+123.160.223.73 1 2 31776 20241231135307
+43.159.144.16 1 1 6700 20241207093013
+45.131.194.66 1 1 5917 20241203194849
+123.160.223.75 1 4 56859 20241212024902
+195.2.81.242 2 2 13400 20241221110528
+43.135.140.225 3 3 20110 20241219074636
+217.156.50.44 3 3 17753 20241229101822
+182.44.2.148 1 1 6704 20241230101726
+43.153.96.233 2 2 13404 20241229111031
+34.45.94.44 1 1 6700 20241213145418
+167.94.146.56 1 2 31776 20241201001731
+117.62.235.53 1 1 6700 20241222113138
+43.153.119.119 2 2 13404 20241213182607
+43.153.71.132 2 2 13400 20241229173507
+115.231.78.15 1 1 6700 20241222144601
+181.214.173.73 2 2 46240 20241207112426
+43.131.39.179 1 1 6700 20241203120554
+138.122.193.221 1 1 6700 20241230060041
+93.158.91.254 1 1 6700 20241219162119
+95.164.156.44 0 1 25076 
+194.135.80.66 4 4 26876 20241217214201
+43.128.67.187 2 2 13408 20241221152223
+43.153.27.244 1 1 6704 20241227081024
+93.158.91.12 1 2 31776 20241202073926
+174.95.105.102 4 4 23668 20241215000305
+198.235.24.81 1 1 23120 20241205233403
+88.210.10.79 2 2 13400 20241220163628
+111.7.96.178 2 5 129329 20241230222735
+195.2.78.89 2 2 13400 20241207142855
+104.168.76.139 2 2 11836 20241206132452
+43.167.239.66 1 1 6710 20241219142500
+34.132.165.228 1 1 6700 20241221150926
+43.166.7.113 1 1 6700 20241226025657
+185.77.223.25 1 1 5917 20241206095228
+199.45.154.126 1 2 31776 20241225130132
+161.35.104.59 1 2 31776 20241207090508
+43.135.133.194 1 1 6704 20241218125528
+98.159.39.10 1 1 5919 20241209200123
+134.122.41.151 1 2 31783 20241208045248
+5.188.62.21 2 2 13400 20241221232831
+45.131.194.55 1 1 5919 20241203194849
+89.47.161.179 2 2 13435 20241228134646
+173.239.196.170 1 1 5917 20241227105319
+139.59.39.175 1 2 31776 20241211084556
+95.164.156.192 0 1 184572 
+43.131.243.208 1 1 6704 20241210002400
+95.164.159.65 0 1 5035 
+35.171.144.152 1 1 23136 20241209181659
+119.96.24.54 1 1 6704 20241211200935
+45.95.243.64 1 1 5917 20241225161503
+43.153.19.83 2 2 13414 20241221032825
+106.227.49.113 3 3 20114 20241231203854
+104.193.135.214 2 2 46240 20241230124956
+49.51.183.15 4 4 26808 20241222150955
+49.51.253.26 1 1 6704 20241217100253
+43.156.109.53 1 1 6700 20241226124506
+137.226.113.44 4 4 26816 20241226201748
+156.233.225.83 1 1 6700 20241212183844
+43.153.102.138 1 1 6700 20241214205755
+93.158.91.30 1 2 31776 20241208144023
+109.205.213.230 1 1 6710 20241220110311
+35.94.49.219 1 1 6700 20241207041358
+34.79.165.231 2 2 46240 20241218102851
+143.198.23.98 1 1 757 20241226073018
+43.159.143.139 1 1 6700 20241228155826
+92.60.40.198 4 4 23668 20241216083013
+182.44.9.147 1 1 6700 20241201192043
+94.103.87.196 2 2 13400 20241219172113
+188.245.116.184 1 1 6700 20241227175508
+212.24.108.42 4 4 26870 20241227111535
+167.71.56.155 1 2 31776 20241213093858
+185.224.128.43 1 1 6700 20241230052010
+185.216.71.110 1 1 6700 20241219201709
+199.45.154.147 1 2 31780 20241221221615
+185.28.181.149 3 3 17753 20241210015105
+189.198.158.4 1 24 3969226 20241230050207
+166.1.255.88 1 1 6700 20241230230815
+88.218.62.29 4 4 26800 20241230092437
+46.228.199.158 1 1 6700 20241206034631
+185.220.101.8 1 1 5919 20241212232328
+144.217.135.187 1 24 3969241 20241219214546
+161.35.192.50 1 2 31780 20241230220149
+82.118.235.244 1 1 5917 20241221233828
+95.164.158.142 0 1 293673 
+41.59.249.98 3 3 17753 20241226174142
+43.153.47.201 1 1 6700 20241206155022
+80.85.247.161 4 4 26800 20241217170851
+178.254.29.124 1 1 6707 20241211122635
+199.45.154.120 1 2 31783 20241218052451
+43.133.72.69 1 1 6700 20241201050616
+43.130.34.74 2 2 13404 20241212011210
+159.223.187.54 1 2 31786 20241217105336
+93.158.91.239 1 1 6700 20241225162638
+64.23.153.228 1 2 31783 20241209074956
+43.153.67.21 2 2 13404 20241225125336
+62.210.97.74 1 1 6700 20241208163349
+43.156.228.27 1 1 6704 20241230123052
+43.130.40.120 1 1 6704 20241231013159
+43.135.145.77 1 1 6700 20241212234618
+45.82.15.54 1 5 132240 20241206231135
+170.106.73.216 1 1 6700 20241208040313
+168.151.215.176 1 1 5917 20241229101820
+43.153.104.196 1 1 6704 20241214142819
+170.106.192.3 2 2 13404 20241229045642
+38.154.186.40 0 1 293673 
+45.139.66.207 0 1 184572 
+167.94.145.103 1 2 31783 20241223092443
+199.45.155.87 1 2 31780 20241229124748
+137.184.52.72 1 1 757 20241225163904
+185.104.219.191 1 1 5917 20241210015104
+146.190.165.204 1 2 31776 20241205071503
+206.168.34.72 1 2 31780 20241222040813
+87.236.176.208 0 1 25076 
+43.130.57.46 1 1 6700 20241225191237
+64.227.159.202 1 1 6704 20241219001757
+5.133.192.99 1 2 31776 20241221053123
+88.210.11.43 2 2 13407 20241210032443
+189.199.71.6 1 24 3969224 20241230050207
+42.83.147.54 2 2 13400 20241218060934
+206.168.34.67 1 2 31776 20241227074212
+203.161.63.25 2 2 46240 20241204122044
+43.159.136.201 1 1 6700 20241222211403
+43.163.8.148 1 1 6700 20241217172350
+101.33.66.34 1 1 6700 20241221212622
+43.130.32.245 1 1 6704 20241226013847
+213.21.228.25 1 1 5917 20241215124844
+192.71.3.222 1 1 6700 20241211083056
+185.247.137.211 1 1 6704 20241230145108
+80.85.245.145 2 2 13400 20241231231001
+198.235.24.123 1 1 23120 20241203063733
+199.45.155.91 1 2 31786 20241215011202
+45.55.208.70 1 2 31776 20241219075824
+111.7.96.180 1 2 31776 20241224063659
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 31
+20241201 18 21 212330 14
+20241202 15 16 124123 10
+20241203 19 21 191605 15
+20241204 21 24 314580 14
+20241205 20 21 208421 14
+20241206 23 28 350190 15
+20241207 17 18 188318 13
+20241208 17 20 222090 12
+20241209 23 28 433724 17
+20241210 18 18 150409 12
+20241211 25 26 240419 18
+20241212 25 29 587365 20
+20241213 21 25 312886 14
+20241214 24 25 242625 16
+20241215 19 23 224564 15
+20241216 16 16 104121 10
+20241217 27 29 276580 19
+20241218 20 44 4187376 14
+20241219 27 91 13405773 19
+20241220 27 140 21298928 16
+20241221 26 39 3518116 17
+20241222 24 26 252811 20
+20241223 19 22 199523 14
+20241224 16 18 190280 12
+20241225 28 35 445682 21
+20241226 26 27 223168 19
+20241227 22 26 295480 18
+20241228 16 25 1181906 13
+20241229 23 88 13298379 14
+20241230 27 79 8362915 20
+20241231 19 24 660814 15
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 6
+30mn-1h 1
+0s-30s 474
+30s-2mn 2
+15mn-30mn 1
+5mn-15mn 1
+2mn-5mn 1
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 25 first Pages must be first (order not required for others)
+BEGIN_SIDER 5
+/ 587 5046585 465 410
+/index.php 71 476594 9 62
+/.well-known/ 5 3785 5 5
+/css/fonts/fontawesome-webfont.woff2 4 308640 1 3
+/sitemap.xml 1 231 0 0
+END_SIDER

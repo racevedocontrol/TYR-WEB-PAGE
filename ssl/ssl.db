@@ -1,0 +1,20 @@
+---
+files:
+  certificate: {}
+  csr: {}
+  key: {}
+indexes:
+  certificate:
+    modulus: {}
+    subject.commonName: {}
+  csr:
+    commonName: {}
+    modulus: {}
+uniques:
+  certificate:
+    friendly_name: {}
+  csr:
+    friendly_name: {}
+  key:
+    friendly_name: {}
+    modulus:ecdsa_curve_name:ecdsa_public: {}

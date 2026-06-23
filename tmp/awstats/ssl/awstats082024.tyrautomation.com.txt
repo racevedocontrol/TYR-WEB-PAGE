@@ -1,0 +1,1195 @@
+AWSTATS DATA FILE 7.8 (build 20200416)
+# If you remove this file, all statistics for date 202408 will be lost/reset.
+# Last config file used to build this data file was /home/tyrahsyt/tmp/awstats/ssl/awstats.tyrautomation.com.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2018                
+POS_TIME 2699                
+POS_VISITOR 34064               
+POS_DAY 44238               
+POS_DOMAIN 3516                
+POS_LOGIN 4211                
+POS_ROBOT 4366                
+POS_WORMS 5029                
+POS_EMAILSENDER 5160                
+POS_EMAILRECEIVER 5303                
+POS_SESSION 45054               
+POS_SIDER 45213               
+POS_FILETYPES 5438                
+POS_DOWNLOADS 5645                
+POS_OS 5693                
+POS_BROWSER 6020                
+POS_SCREENSIZE 7442                
+POS_UNKNOWNREFERER 7516                
+POS_UNKNOWNREFERERBROWSER 8463                
+POS_ORIGIN 9060                
+POS_SEREFERRALS 9198                
+POS_PAGEREFS 9383                
+POS_SEARCHWORDS 9531                
+POS_KEYWORDS 9683                
+POS_MISC 2363                
+POS_ERRORS 9742                
+POS_CLUSTER 4067                
+POS_SIDER_404 9869                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20240901010207 120 13456 3681877624461
+FirstTime 20240801015815
+LastTime 20240831184208
+LastUpdate 20240901083453 120 0 119 0 0
+TotalVisits 338                 
+TotalUnique 251                 
+MonthHostsKnown 0                   
+MonthHostsUnknown 265                 
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+TotalMisc 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+PDFSupport 0 0 0
+FlashSupport 0 0 0
+RealPlayerSupport 0 0 0
+JavascriptDisabled 0 0 0
+QuickTimeSupport 0 0 0
+DirectorSupport 0 0 0
+AddToFavourites 0 0 0
+JavaEnabled 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 26 27 273219 129 130 52659
+1 20 20 231094 36 38 55483
+2 20 20 196632 8 14 78261
+3 24 31 439027 56 80 514541
+4 16 16 107422 16 23 36883
+5 21 23 240257 37 50 63150
+6 10 10 66280 118 132 810021
+7 22 25 644204 12 12 14232
+8 26 35 449323 30 43 65113
+9 29 57 4324524 153 167 168460
+10 29 42 618616 226 231 75200
+11 18 18 179727 254 271 360101
+12 13 17 222247 13 23 45470
+13 16 18 383007 99 118 473981
+14 22 23 284423 8 11 29791
+15 20 46 4191749 17 29 302573
+16 13 13 85649 128 137 374423
+17 16 16 119082 15 18 45832
+18 19 47 4809570 134 174 3229120
+19 21 25 290433 255 294 117264
+20 36 41 473060 29 38 141923
+21 21 25 664878 11 32 772441
+22 18 23 367331 24 24 2043
+23 13 13 85715 232 232 43513
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 25 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 34
+us 112 179 7036163
+ro 109 109 729822
+cn 43 51 570208
+dk 30 30 201525
+jp 29 29 194369
+at 26 26 174668
+ru 18 18 189751
+in 14 15 109492
+lt 10 10 67175
+se 10 15 192384
+sc 10 10 127986
+ca 9 11 225456
+de 8 8 53614
+ir 6 6 35504
+vn 4 4 92480
+eu 4 4 92480
+tr 4 4 23672
+it 4 4 92480
+ua 4 6 282087
+fr 4 4 40873
+mx 4 55 8654995
+bg 3 3 14157
+cl 3 3 52157
+gb 3 3 20100
+nl 3 3 20100
+lb 2 2 46240
+my 2 2 46240
+th 2 2 11834
+be 2 4 63556
+hn 2 5 228083
+pl 1 1 5934
+gr 2 3 38484
+eg 1 1 6700
+pa 1 1 6700
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 25 first Hits must be first (order not required for others)
+BEGIN_ROBOT 14
+Googlebot/ 69 1559535 20240830211429 0
+AhrefsBot/ 46 4591525 20240831011907 0
+no_user_agent 15 323780 20240830010324 0
+Go\-http\-client/ 13 51670 20240823093102 0
+bingbot/ 11 589425 20240831055624 0
+bot[\s_+:,\.\;\/\\-] 6 39419 20240821052324 0
+Googlebot\-Image/ 5 125380 20240830030059 0
+survey 4 92536 20240808195650 0
+SemrushBot/ 4 20331 20240825104605 0
+MJ12bot/ 4 23668 20240823044227 0
+curl 3 20100 20240806051627 0
+feed 3 54865 20240828083414 0
+Apache\-HttpClient/ 2 13400 20240824054036 0
+DotBot/ 2 46240 20240808130213 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 8
+xml 1 231 0 0
+js 20 988939 0 0
+html 401 3646079 0 0
+jpg 105 14138971 0 0
+woff2 1 77160 0 0
+php 86 577238 0 0
+png 5 25175 0 0
+css 12 293676 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 0
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 19
+linuxubuntu 5 5
+Unknown 63 33
+macosx9 1 1
+winxp 1 1
+androidnougat 3 3
+win10 370 291
+androidmarshmallow 1 1
+win2003 1 1
+unix 2 2
+macosx 17 12
+android 2 2
+winnt 1 1
+win8.1 2 2
+androidkitkat 1 1
+win7 13 13
+macosx15 50 26
+linux 30 26
+ios_iphone 65 65
+android10 3 3
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 66
+chrome110.0.0.0 2 2
+chrome113.0.5666.197 1 0
+chrome60.0.3112.107 2 2
+firefox126.0 1 1
+firefox63.0 1 1
+firefox114.0 18 18
+chrome96.0.4664.110 181 177
+chrome88.0.4240.193 2 2
+chrome107.0.0.0 7 4
+chrome124.0.6367.63 2 2
+chrome51.0.2704.103 4 4
+chrome121.0.0.0 20 10
+chrome91.0.4472.114 15 10
+chrome100.0.4896.60 6 6
+firefox115.0 1 1
+chrome124.0.6367.92 2 2
+chrome105.0.0.0 12 7
+chrome108.0.0.0 9 1
+opera10.00 1 1
+chrome126.0.6478.182 1 1
+opera89.0.4447.51 6 6
+chrome74.0.3729.157 1 1
+netscape5.0 5 5
+chrome70.0.3329.88 1 1
+chrome103.0.0.0 4 4
+msie7.0 2 2
+chrome74.0.3729.169 3 3
+chrome127.0.0.0 57 6
+chrome80.0.3987.149 1 1
+mozilla 42 12
+chrome124.0.6367.91 2 2
+chrome114.0.0.0 31 31
+chrome94.0.4606.81 3 1
+Unknown 19 19
+chrome87.0.4280.88 6 2
+firefox123 1 1
+chrome104.0.5112.105 1 1
+chrome118.0.5993.70 2 2
+chrome115.0.0.0 1 0
+edge44 4 4
+chrome103.0.5060.114 2 2
+chrome124.0.6367.93 2 2
+firefox108.0 2 2
+safari9.0 1 1
+chrome124.0.6367.62 2 2
+chrome101.0.4951.67 2 2
+chrome124.0.0.0 2 2
+safari13.0.3 64 64
+chrome109.0.0.0 2 2
+chrome122.0.0.0 3 3
+msie11.0 1 1
+chrome80.0.3987.162 1 1
+chrome70.0.3235.88 1 1
+chrome126.0.0.0 35 18
+android 1 1
+chrome68.0.3440.91 1 1
+chrome90.0.4430.85 3 3
+chrome124.0.6367.61 6 6
+chrome120.0.0.0 2 2
+chrome102.0.0.0 2 1
+firefox81.0 1 1
+chrome58.0.3029.110 1 1
+chrome83.0.4103.97 2 2
+firefox122.0 1 1
+chrome78.0.3904.108 9 9
+chrome113.0.0.0 2 2
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 13
+python-requests/2.31.0 20240819104027
+undici 20240801154752
+GlobalWebSearchx 20240810030327
+Mozilla/5.0_(compatible;_Dataprovider.com) 20240823093834
+python-requests/2.27.1 20240826035035
+python-requests/2.32.2 20240803124422
+Expanse,_a_Palo_Alto_Networks_company,_searches_across_the_global_IPv4_space_multiple_times_per_day_to_identify_customers&#39;_presences_on_the_Internet._If_you_would_like_to_be_excluded_from_our_scans,_please_send_IP_addresses/domains_to:_scaninfo@paloaltonetworks.com 20240829223818
+python-requests/2.32.3 20240827132737
+fasthttp 20240813080911
+Mozilla/5.0_researchscan.comsys.rwth-aachen.de 20240808210339
+Mozilla/5.0_zgrab/0.x 20240831171749
+Mozilla/5.0_(compatible;_CensysInspect/1.1;__https://about.censys.io/) 20240821205106
+Mozilla/5.0_(compatible;_InternetMeasurement/1.0;__https://internet-measurement.com/) 20240821082124
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 8
+GlobalWebSearchx 20240810030327
+undici 20240801154752
+fasthttp 20240813080911
+Expanse,_a_Palo_Alto_Networks_company,_searches_across_the_global_IPv4_space_multiple_times_per_day_to_identify_customers&#39;_presences_on_the_Internet._If_you_would_like_to_be_excluded_from_our_scans,_please_send_IP_addresses/domains_to:_scaninfo@paloaltonetworks.com 20240829223818
+python-requests/2.32.2 20240803124422
+python-requests/2.32.3 20240827132737
+python-requests/2.31.0 20240819104027
+python-requests/2.27.1 20240826035035
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 335 363
+From1 5 5
+From2 5 5
+From3 0 0
+From4 144 258
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 2
+www_google_com_br 1 1
+www_google_com 4 4
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 25 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 0
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 25 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 4
+206 3 1500
+403 44 396
+404 2048 298708
+500 25 20000
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 507
+/wp-admin/css/colors/blue/index.php 1 -
+/ova.phpalfa 2 http://tyrautomation.com/ova.phpalfa
+//wp-includes/ID3/license.txt 1 -
+/common-bundle.js 4 -
+/wp-blog-header.php 4 http://tyrautomation.com/wp-blog-header.php
+/wp-includes/assets/index.php 2 http://tyrautomation.com/wp-includes/assets/index.php
+/1337.php 3 http://tyrautomation.com/1337.php
+/wp-ver.php 3 www.google.com
+/wp-content/tmpls.php 2 http://tyrautomation.com/wp-content/tmpls.php
+/wp-includes/images/wp-login.php 2 http://tyrautomation.com/wp-includes/images/wp-login.php
+/wp-content/uploads/wp-login.php 2 http://tyrautomation.com/wp-content/uploads/wp-login.php
+/wp-l0gin.php 2 http://tyrautomation.com/wp-l0gin.php
+/lala.php 2 http://tyrautomation.com/lala.php
+/wp-content/plugins/admin.php 1 -
+/contact.php 1 -
+/wp-includes.bak/html-api/about.php 7 -
+/wp-admin/network/about.php 1 http://tyrautomation.com/wp-admin/network/about.php
+/admin-post.php 7 -
+/wp-add.php 2 -
+/wp-includes/Requests/Text/admin.php 8 -
+/yanz.php 7 -
+/ee.php 4 http://tyrautomation.com/ee.php
+/administrator/ 1 -
+/admin.php 11 http://tyrautomation.com//admin.php
+//wordpress/wp-includes/wlwmanifest.xml 7 -
+/inputs.php 2 -
+/wp-content/shell.php 3 http://tyrautomation.com/wp-content/shell.php
+//news/wp-includes/wlwmanifest.xml 6 -
+/wp-admin/wso.php 2 http://tyrautomation.com/wp-admin/wso.php
+/fr/priv8.php 4 http://tyrautomation.com/fr/priv8.php
+/wp-login.php 3 -
+/wsoyanz.php 8 -
+/wp-includes/rest-api/about.php 9 -
+/ioxi02.php 1 http://tyrautomation.com/ioxi02.php
+/.well-known/alfanew.php 1 -
+/wp-admin/user/about.php 2 http://tyrautomation.com/wp-admin/user/about.php
+/wp-includes/item.php 3 http://tyrautomation.com/wp-includes/item.php
+/conf/.env 1 -
+/source.php 1 -
+/wp-content/upgrade-temp-backup/about.php 7 -
+/ini.php 3 http://tyrautomation.com/ini.php
+/wp-includes/Text/wp-login.php 3 http://tyrautomation.com/wp-includes/Text/wp-login.php
+/xt/index.php 1 http://tyrautomation.com/xt/index.php
+/admin/controller/extension/extension/ 3 binance.com
+/wp-admin/maint/maint/ajax-actions.php 7 -
+/wp-content/ 3 http://tyrautomation.com/wp-content/
+/libraries/phpmailer/updates.php 8 -
+/wp-admin/network/cloud.php 8 -
+/wp-includes/fonts/index.php 2 http://tyrautomation.com/wp-includes/fonts/index.php
+/wp-includes/images/about.php 8 -
+/en/index.php 3 http://tyrautomation.com/en/index.php
+//cms/wp-includes/wlwmanifest.xml 7 -
+/wp-admin/install.php 2 -
+/files/index.php 1 -
+/new/ 1 -
+/wp-admin/index.php 1 -
+/wp-content/plugins/seoplugins/mar.php 7 -
+/wp-includes/makeasmtp.php 1 -
+/wp-content/plugins/hellopress/wp_filemanager.php 2 -
+/images/about.php 7 -
+/about.php7 7 -
+/wp-includes/wp-class.php 5 http://tyrautomation.com/wp-includes/wp-class.php
+/img/about.php 7 -
+/images/xmrlpc.php 8 -
+/chosen.php 4 http://tyrautomation.com//chosen.php
+/wp-content/admin.php 2 http://tyrautomation.com/wp-content/admin.php
+/ova-tools.php 3 http://tyrautomation.com/ova-tools.php
+/tiny.php 3 http://tyrautomation.com/tiny.php
+/wp-includes/widgets/include.php 4 http://tyrautomation.com/wp-includes/widgets/include.php#admin
+/customize.php 4 http://tyrautomation.com/customize.php
+/wp-admin/js/widgets/cloud.php 7 -
+/wp-content/plugins/core/include.php 4 http://tyrautomation.com/wp-content/plugins/core/include.php
+/plugins/file-uploader/server/php/index.php 1 -
+/admin/assets/uploadify/uploadify.css 1 -
+/class.api.php 2 http://tyrautomation.com/class.api.php#888xyz999
+/wp-admin/cloud.php 7 -
+/.well-known/acme-challenge/index.php 4 http://tyrautomation.com/.well-known/acme-challenge/index.php
+/up.php 2 http://tyrautomation.com/up.php
+/.well-known/pki-validation/afnew.php 1 -
+/alfa-rex2.php7 7 -
+/alfanew.PhP7 3 http://tyrautomation.com/alfanew.PhP7
+/wp-includes/block-patterns/about.php 7 -
+/alfa.php 2 http://tyrautomation.com/alfa.php
+/wso.PHP 1 http://tyrautomation.com/wso.PHP
+/cjfuns.php 2 http://tyrautomation.com/cjfuns.php
+/engine.php 1 -
+/modules/jmarketplace/views/js/multipleshipping.js 1 -
+/uploadify/uploadify.css 1 -
+/css/index.php 5 http://tyrautomation.com/css/index.php
+/wp-content/themes/pridmag/db.php 9 -
+/wp-includes/css/index.php 2 http://tyrautomation.com/wp-includes/css/index.php
+/plugins.php 4 http://tyrautomation.com/plugins.php
+/ads.txt 1 http://www.tyrautomation.com/ads.txt
+/user.php 4 http://tyrautomation.com/user.php
+/robots.txt 72 -
+/wp-content/batm.php 3 http://tyrautomation.com/wp-content/batm.php
+/wp-includes/js/jquery/jquery.js 1 www.google.com
+/assets/js/file-uploader/server/php/index.php 1 -
+/wp-admin/images/admin.php 2 http://tyrautomation.com/wp-admin/images/admin.php
+/wp-content/plugins/seoo/wsoyanz1.php 7 -
+/b.php 3 http://tyrautomation.com/b.php
+/.well-known/acme-challenge/xmrlpc.php 7 -
+/alfa-rex.php56 4 http://tyrautomation.com/alfa-rex.php56
+/init.php 1 http://tyrautomation.com/init.php
+/wordpress/ 1 -
+/wp-admin/css/colors/coffee/index.php 2 http://tyrautomation.com/wp-admin/css/colors/coffee/index.php
+/wp-content/ice.php 4 http://tyrautomation.com/wp-content/ice.php
+/wp-admin/js/about.php 16 -
+/assets/dropdown.php 4 http://tyrautomation.com/assets/dropdown.php
+/configs.php 1 -
+/alfanew.php7 7 -
+/about/function.php 4 http://tyrautomation.com/about/function.php
+/.well-known/acme-challenge/mariju.php 1 -
+/admin/ 2 -
+/_profiler/phpinfo 1 -
+//sito/wp-includes/wlwmanifest.xml 6 -
+/elfinder/php/connector.minimal.php 1 -
+/wp-includes/js/jcrop/Jcrop.php 3 http://tyrautomation.com/wp-includes/js/jcrop/Jcrop.php
+/alfanew2.php7 8 -
+/wp-includes/admin.php 3 http://tyrautomation.com/wp-includes/admin.php
+/wp-admin/network/xmrlpc.php 8 -
+/form.php 1 -
+/wp-content/upgrade/function.php 1 -
+/ajax-actions.php 7 -
+/alfanew.php 7 -
+/wp-admin/images/file1.php 1 -
+//wp2/wp-includes/wlwmanifest.xml 6 -
+/repeater.php 8 -
+/.well-known/pki-validation/wp-sigunq.php 1 -
+/images/class-config.php 1 -
+//blog/wp-includes/wlwmanifest.xml 7 -
+/404.php 3 http://tyrautomation.com/404.php
+/shell.php 3 http://tyrautomation.com/shell.php
+/wp-includes/mah.php 1 http://tyrautomation.com/wp-includes/mah.php
+/wp-includes/images/css.php 1 -
+/worksec.php 2 http://tyrautomation.com/worksec.php
+/assets/file-uploader/server/php/index.php 1 -
+/goods.php 3 http://tyrautomation.com/goods.php
+/doc.php 3 http://tyrautomation.com/doc.php
+/wp-admin/includes/cloud.php 7 -
+/sitemap.xml.gz 2 -
+/wp-includes/product.php 2 http://tyrautomation.com/wp-includes/product.php
+/.well-known/acme-challenge/fond.php 1 -
+/asus.php 1 -
+/text.php 3 http://tyrautomation.com/text.php
+/sites/all/libraries/elfinder-1.1/connectors/php/connector.php 1 -
+/administrator/components/com_simplephotogallery/lib/uploadFile.php 1 -
+/randkeyword.php 3 http://tyrautomation.com/randkeyword.php
+/glpi/vendor/network.php 2 http://tyrautomation.com/glpi/vendor/network.php
+/sitemaps.xml 2 -
+/wp-includes/ID3/index.php 3 http://tyrautomation.com/wp-includes/ID3/index.php
+/blog.php 1 -
+/wp-content/plugins/Core-Econ/upH.php 4 http://tyrautomation.com/wp-content/plugins/Core-Econ/upH.php
+/templates/hcapmaster_comps.php 1 -
+/wp-content/plugins/hello.php 3 http://tyrautomation.com/wp-content/plugins/hello.php
+/simpla/ 1 -
+/.well-known/radio.php 4 http://tyrautomation.com/.well-known/radio.php
+/wp-content/wso.php 1 http://tyrautomation.com/wp-content/wso.php#UEjlZcWL
+/admin/upload.php 1 -
+/web.php 3 http://tyrautomation.com/web.php
+/wp-content/content.php 4 http://tyrautomation.com/wp-content/content.php
+/assets/uploadify/uploadify.css 1 -
+/editor.php 3 http://tyrautomation.com/editor.php
+/wp-22.php 2 http://tyrautomation.com/wp-22.php
+/wp-includes/wp-login.php 2 http://tyrautomation.com/wp-includes/wp-login.php
+/ticket/vendor/htmlawed/htmlawed/gel4y.php 1 http://tyrautomation.com/ticket/vendor/htmlawed/htmlawed/gel4y.php
+/wp-content/themes/sketch/404.php 3 http://tyrautomation.com/wp-content/themes/sketch/404.php
+/add_class.php 1 -
+/browse.php 1 -
+/wp-header.php 3 http://tyrautomation.com/wp-header.php
+/wp-content/themes/hideo/network.php 4 http://tyrautomation.com/wp-content/themes/hideo/network.php
+/themes.php 4 http://tyrautomation.com/themes.php
+/sites/all/libraries/elfinder/php/connector.minimal.php 1 -
+/adminfuns.php7 8 -
+/wp-admin/css/colors/index.php 11 -
+/wp-iuu.php 1 -
+/img/flags_matrix.png 19 https://www.tyrautomation.com/
+/wp-content/languages/index.php 4 http://tyrautomation.com/wp-content/languages/index.php
+/wp-admin/about.php 2 http://tyrautomation.com/wp-admin/about.php
+/dropdown.php 12 http://tyrautomation.com/dropdown.php
+/modules/simpleimportproduct/index.php 1 -
+/wp-includes/rest-api/index.php 3 http://tyrautomation.com/wp-includes/rest-api/index.php
+/wp-content/themes/seotheme/mar.php 7 -
+/wp-content/plugins/essential-addons-for-elementor-lite/readme.txt 3 www.google.com
+/wp-admin/css/about.php 9 -
+/admin/uploadify/uploadify.css 1 -
+/js/uploadify/uploadify.css 1 -
+/libraries/legacy/updates.php 8 -
+/elfinder/connectors/php/connector.php 1 -
+/wp-admin/images/xmrlpc.php 7 -
+/magento_version 1 -
+/dqbayyrz.php 1 -
+/test.php 3 http://tyrautomation.com/test.php
+/wp-content/plugins/linkpreview/db.php 7 -
+/x/index.php 3 http://tyrautomation.com/x/index.php
+/img/xmrlpc.php 7 -
+//shop/wp-includes/wlwmanifest.xml 7 -
+/avaa.php 7 -
+/security.txt 2 -
+/html5shiv.min.js 2 -
+/wp-config-sample.php 1 http://tyrautomation.com/wp-config-sample.php
+/wp-HbJxZ2.php 4 http://tyrautomation.com/wp-HbJxZ2.php
+/js/elfinder/php/connector.minimal.php 1 -
+/images/ 3 binance.com
+/wp-admin/images/wp-signup.php 4 http://tyrautomation.com/wp-admin/images/wp-signup.php
+/xp.php 1 -
+/layouts/System/VisitorIdentification.aspx 1 -
+/alfa-rex.php7 7 -
+/bak.php 1 -
+/wp-content/themes/about.php 7 -
+/x.php 7 http://tyrautomation.com/x.php
+/wp-includes/widgets/themes.php 1 -
+/.well-known/security.txt 3 -
+/wp-admin/css/colors/cloud.php 7 -
+/wp-content/themes/seotheme/db.php 7 -
+/sitemap.txt 2 -
+/css/cloud.php 8 -
+/wp-links.php 4 http://tyrautomation.com/wp-links.php
+/wp-includes/Requests/about.php 10 -
+/assets/js/uploadify/uploadify.css 1 -
+/wp-includes/sodium_compat/src/Core/Curve25519/Ge/network.php 2 http://tyrautomation.com/wp-includes/sodium_compat/src/Core/Curve25519/Ge/network.php
+/wp-admin/user/cloud.php 7 -
+/update.php 1 -
+/admin/assets/file-uploader/server/php/index.php 1 -
+/assets/plugins/file-uploader/server/php/index.php 1 -
+/wp-content/plugins/fix/up.php 4 http://tyrautomation.com/wp-content/plugins/fix/up.php
+/403.php 2 http://tyrautomation.com/403.php
+//wp1/wp-includes/wlwmanifest.xml 6 -
+/upgrade.php 3 http://tyrautomation.com/upgrade.php
+/shell20211028.php 2 http://tyrautomation.com/shell20211028.php
+/lock360.php 2 http://tyrautomation.com/lock360.php
+/wp-includes/fonts/wp-login.php 1 http://tyrautomation.com/wp-includes/fonts/wp-login.php
+/defaults.php 3 http://tyrautomation.com/defaults.php
+/mah.php 3 http://tyrautomation.com/mah.php
+/file.php 3 http://tyrautomation.com/file.php
+/wp-admin/network/wp-login.php 2 http://tyrautomation.com/wp-admin/network/wp-login.php
+/images/cloud.php 8 -
+/about.php 11 -
+/wp-admin/user/index.php 1 -
+/s.php 2 http://tyrautomation.com/s.php
+/wp-includes/Text/about.php 9 -
+/.well-known/traffic-advice 1 -
+/wp-content/plugins/Cache/Cache.php 7 -
+/wp-admin/css/license.php 1 -
+/wp-admin/includes/xmrlpc.php 8 -
+/wp-includes/js/tinymce/plugins/compat3x/css/index.php 4 http://tyrautomation.com/wp-includes/js/tinymce/plugins/compat3x/css/index.php
+/wp-includes/css/dist/niil.php 2 http://tyrautomation.com/wp-includes/css/dist/niil.php
+/link.php 3 http://tyrautomation.com/link.php
+/.well-known/acme-challenge/upfile.php 4 http://tyrautomation.com/.well-known/acme-challenge/upfile.php
+/wp-includes/style-engine/about.php 9 -
+/wp-content/mah.php 2 http://tyrautomation.com/wp-content/mah.php
+/public/makeasmtp.php 1 -
+/wp-content/themes/travel/issue.php 1 http://tyrautomation.com/wp-content/themes/travel/issue.php
+/cp.php 1 -
+/wp-admin/images/index.php 10 -
+/img/cloud.php 7 -
+/wp-admin/xmrlpc.php 7 -
+/Contacts/ 20 -
+/ioxi-rex3.php7 2 http://tyrautomation.com/ioxi-rex3.php7
+//wp/wp-includes/wlwmanifest.xml 7 -
+/wp-content/uploads/ 1 http://tyrautomation.com/wp-content/uploads/
+/assets/library.php 4 http://tyrautomation.com/assets/library.php
+/wp-content/uploads/index.php 3 http://tyrautomation.com/wp-content/uploads/index.php
+/504.php 2 http://tyrautomation.com/504.php
+/dropzone/dropzone-amd-module.min.js 1 -
+/.well-known/pki-validation/xmrlpc.php 10 -
+/.well-known/about.php 8 -
+/wp-admin/wp-login.php 3 http://tyrautomation.com/wp-admin/wp-login.php
+/uploads/ 3 binance.com
+/jindex.php 3 http://tyrautomation.com/jindex.php
+/wp-cXjq2.php 4 http://tyrautomation.com/wp-cXjq2.php
+/ebs.php7 8 -
+/credits.php 3 http://tyrautomation.com/credits.php
+/ws.php 4 http://tyrautomation.com/ws.php
+/wp-p.php7 7 -
+/wp-admin/repeater.php 7 -
+/css/xmrlpc.php 7 -
+/ws.php7 7 -
+/data.php 4 http://tyrautomation.com/data.php
+/contact 2 https://tyrautomation.com/contact
+/.well-known/cloud.php 1 -
+/class.php 4 http://tyrautomation.com/class.php
+/wp-conflg.php 3 http://tyrautomation.com/wp-conflg.php
+/wp-admin/ajax-actions.php 7 -
+/wp-admin.php 3 http://tyrautomation.com/wp-admin.php
+/wp-admin/wp-signup.php 1 -
+/c.php 3 http://tyrautomation.com/c.php
+/.well-known/acme-challenge/cloud.php 18 -
+/sites/all/libraries/elfinder-1.2/src/connectors/php/connector.php 2 -
+//media/wp-includes/wlwmanifest.xml 5 -
+/smaxx.php 1 -
+/sitemap_index.xml 2 -
+/wp-content/cong.php 2 http://tyrautomation.com/wp-content/cong.php
+/.well-known/pki-validation/admin.php 3 http://tyrautomation.com/.well-known/pki-validation/admin.php
+//xmlrpc.php 4 -
+/inc.php 3 http://tyrautomation.com/inc.php
+/home.php 3 http://tyrautomation.com/home.php
+/wp-admin/images/about.php 7 -
+/.well-known/pki-validation/cloud.php 7 -
+/wp-content/updraft/about.php 7 -
+/hshs.php 4 http://tyrautomation.com/hshs.php
+/img/icon-logo.svg 19 https://www.tyrautomation.com/
+/wp-admin/js/network.php 2 http://tyrautomation.com/wp-admin/js/network.php
+/bypass.php 4 http://tyrautomation.com/bypass.php
+/lv.php 4 http://tyrautomation.com/lv.php
+/mariju.php 4 http://tyrautomation.com/mariju.php
+/sidwsi.PhP7 1 http://tyrautomation.com/sidwsi.PhP7
+/autoload_classmap.php 3 http://tyrautomation.com/autoload_classmap.php
+/h.php 4 http://tyrautomation.com/h.php
+/wp-mail.php 3 http://tyrautomation.com/wp-mail.php
+/wp-admin/css/colors/blue/cloud.php 7 -
+/admin/content/sitetree/ 1 -
+/wp-includes/about.php 7 -
+//test/wp-includes/wlwmanifest.xml 7 -
+/xml.php 2 http://tyrautomation.com/xml.php
+/wp-admin/includes/about.php 7 -
+/wp-admin/maint/upfile.php 4 http://tyrautomation.com/wp-admin/maint/upfile.php
+/kbuedkwu.php 1 -
+/wp-content/plugins/index.php 4 http://tyrautomation.com/wp-content/plugins/index.php
+/js/elfinder/php/connector.php 1 -
+/wp-content/plugins/pwnd/pwnd.php 4 http://tyrautomation.com/wp-content/plugins/pwnd/pwnd.php
+/atomlib.php 4 http://tyrautomation.com/atomlib.php
+/alfa-rex.php 3 http://tyrautomation.com/alfa-rex.php
+/index.html 1 -
+/admin/plugins/uploadify/uploadify.css 1 -
+/index.php 87 -
+/cache-compat.php 7 -
+/mini.php 2 http://tyrautomation.com/mini.php
+/copypaths.php 4 http://tyrautomation.com/copypaths.php
+//2020/wp-includes/wlwmanifest.xml 2 -
+/uploader.php 3 http://tyrautomation.com/uploader.php
+/wp-content/updates.php 7 -
+/lock.php 3 http://tyrautomation.com/lock.php
+//2018/wp-includes/wlwmanifest.xml 5 -
+/wp-content/plugins/seoplugins/db.php 8 -
+/wp-includes/SimplePie/index.php 2 http://tyrautomation.com/wp-includes/SimplePie/index.php
+/wp-content/about.php 11 -
+/fileupload/index.php 1 -
+/wp-admin/css/colors/blue/xmrlpc.php 7 -
+/wp-content/repeater.php 7 -
+/plugin.php 3 http://tyrautomation.com/plugin.php
+/js/mage/cookies.js 1 -
+/wp-content/plugins/core-plugin/include.php 2 http://tyrautomation.com/wp-content/plugins/core-plugin/include.php
+/wp-content/blogs.dir/about.php 7 -
+/radio.php 3 http://tyrautomation.com/radio.php
+/fm.php 3 http://tyrautomation.com/fm.php
+/wp-content/themes/include.php 2 http://tyrautomation.com/wp-content/themes/include.php
+/wp-content/plugins/index-ajax-response.php 1 -
+/wp-2019.php 1 http://tyrautomation.com/wp-2019.php
+/wp-content/radio.php 1 http://tyrautomation.com/wp-content/radio.php
+/a188dd9ce9cc0005a28c4dd9171390fd-bundle.js 4 -
+/upload.php 3 http://tyrautomation.com/upload.php
+/xx.php 4 http://tyrautomation.com/xx.php
+/lufix.php 4 http://tyrautomation.com/lufix.php
+/wp-content/themes/extol/settings.php 4 http://tyrautomation.com/wp-content/themes/extol/settings.php
+/wp-bdd.php 2 -
+/dirs.php 1 -
+/public/assets/file-uploader/server/php/index.php 1 -
+/js/atomlib.php 1 -
+/wp-admin/css/index.php 10 -
+/wordpress/about.php 1 -
+/wp-includes/SimplePie/plugins.php 4 http://tyrautomation.com/wp-includes/SimplePie/plugins.php
+/sites/all/libraries/elfinder/php/connector.php 1 -
+/wp-content/plugins/seoo/wsoyanz.php 7 -
+/wp-content/plugins/dummyyummy/wp-signup.php 2 http://tyrautomation.com/wp-content/plugins/dummyyummy/wp-signup.php
+/as.php 4 http://tyrautomation.com/as.php
+/wp-atom.php 1 -
+/simple.php 7 http://tyrautomation.com/simple.php
+/wp-content/themes/twentyfive/include.php 3 http://tyrautomation.com/wp-content/themes/twentyfive/include.php
+/wp-includes/customize/about.php 9 -
+/temp/ 1 -
+/wp-admin/images/cloud.php 7 -
+/wp-configs.php 1 -
+//website/wp-includes/wlwmanifest.xml 6 -
+/vendor/htmlawed/htmlawed/gel4y.php 2 http://tyrautomation.com/vendor/htmlawed/htmlawed/gel4y.php
+/wp-content/themes/themes.php 1 -
+/wp-includes/IXR/wp-login.php 1 http://tyrautomation.com/wp-includes/IXR/wp-login.php
+/wp-content/themes.php 3 http://tyrautomation.com/wp-content/themes.php
+/wp-admin/user/xmrlpc.php 8 -
+/backup/ 1 -
+/elfinder/elfinder.html 1 -
+/wp-content/languages/about.php 7 -
+/wp-json/litespeed/v1/cdn_status 1 http://tyrautomation.com/wp-json/litespeed/v1/cdn_status
+//2021/wp-includes/wlwmanifest.xml 1 -
+/assets/js/dropzone/dropzone-amd-module.min.js 1 -
+/wp-admin/classwithtostring.php 1 http://tyrautomation.com/wp-admin/classwithtostring.php
+/wp-admin/maint/index.php 3 http://tyrautomation.com/wp-admin/maint/index.php
+/database.php 1 -
+/wp-includes/widgets/about.php 7 -
+/small.php 4 http://tyrautomation.com/small.php
+/wp-admin/js/index.php 2 http://tyrautomation.com/wp-admin/js/index.php
+/wp-includes/pomo/about.php 8 -
+//site/wp-includes/wlwmanifest.xml 7 -
+/index_.php 1 -
+/blog/ 1 -
+/img/icon-logo-red.svg 19 https://www.tyrautomation.com/
+/wp-content/plugins/book-form/lndex.php 4 http://tyrautomation.com/wp-content/plugins/book-form/lndex.php
+/humans.txt 1 http://www.tyrautomation.com/humans.txt
+/sites/all/libraries/elfinder-1.1/src/connectors/php/connector.php 1 -
+/wp-admin/css/colors/xmrlpc.php 8 -
+/wp-admin/css/ 7 binance.com
+/install.php 3 http://tyrautomation.com/install.php
+/wp.php 3 http://tyrautomation.com/wp.php
+/wp-content/plugins/WordPressCore/include.php 2 http://tyrautomation.com/wp-content/plugins/WordPressCore/include.php
+/comdofuns.php 1 -
+/jp.php 2 http://tyrautomation.com/jp.php
+/wp-content/plugins/about.php 1 -
+/libraries/vendor/updates.php 8 -
+/3m/wp-admin/css/colors/blue/ 4 http://tyrautomation.com/3m/wp-admin/css/colors/blue/
+/elfinder/src/connectors/php/connector.php 1 -
+/wp-includes/js/themes.php 1 http://tyrautomation.com/wp-includes/js/themes.php
+/alfa-rex.php8 2 http://tyrautomation.com/alfa-rex.php8
+/.well-known/pki-validation/about.php 11 -
+/wp-content/plugins/revslider/includes/external/page/index.php 3 http://tyrautomation.com/wp-content/plugins/revslider/includes/external/page/index.php
+/wp/ 1 -
+/menu.php 4 http://tyrautomation.com/menu.php
+/indosec.php 3 http://tyrautomation.com/indosec.php
+/wp-admin/js/widgets/xmrlpc.php 8 -
+/wp-head.php 1 http://tyrautomation.com/wp-head.php#yanz
+/wp-content/item.php 3 http://tyrautomation.com/wp-content/item.php
+/wp-content/banners/about.php 7 -
+/wp-includes/repeater.php 7 -
+/function.php 3 http://tyrautomation.com/function.php
+/css.php 3 http://tyrautomation.com/css.php
+/goat1.php 1 -
+/cloud.php 7 -
+/cong.php 3 http://tyrautomation.com/cong.php
+/wp-content/themes/travelscape/json.php 4 http://tyrautomation.com/wp-content/themes/travelscape/json.php
+/wp-admin/css/colors/coffee/xmrlpc.php 8 -
+/media/system/js/core.js 2 http://tyrautomation.com/media/system/js/core.js
+/wp-content/themes/twenty/twenty.php 1 http://tyrautomation.com/wp-content/themes/twenty/twenty.php
+/log.php 3 http://tyrautomation.com/log.php
+/w.php 4 http://tyrautomation.com/w.php
+/rc.php 3 http://tyrautomation.com/rc.php
+/wp-content/plugins/download-plugin/wp-access.php 1 http://tyrautomation.com/wp-content/plugins/download-plugin/wp-access.php
+/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php 1 -
+/xmlrpc.php 2 http://tyrautomation.com/xmlrpc.php
+/wp-includes/pomo/install.php 1 -
+/file-uploader/server/php/index.php 1 -
+/classwithtostring.php 7 http://tyrautomation.com/classwithtostring.php
+/moon.php 3 http://tyrautomation.com/moon.php
+/wp-admin/css/colors/blue/ 3 http://tyrautomation.com/wp-admin/css/colors/blue/
+/wp-content/index.php 1 -
+/wp-admin/dropdown.php 9 -
+/.well-known/pki-validation/file.php 5 http://tyrautomation.com/.well-known/pki-validation/file.php
+/wp-signup.php 2 http://tyrautomation.com/wp-signup.php
+/wp-includes/Requests/network.php 3 http://tyrautomation.com/wp-includes/Requests/network.php
+/xmrlpc.php 7 -
+/.tmb/cloud.php 1 http://tyrautomation.com/.tmb/cloud.php
+/wp-includes/ID3/about.php 10 -
+/ALFA_DATA/alfacgiapi/wp-conflg.php 1 -
+/okaoka.php 4 http://tyrautomation.com/okaoka.php
+/index/function.php 1 http://tyrautomation.com/index/function.php
+/wp-aa.php 1 www.google.com
+/wp-content/epinyins.php 1 http://tyrautomation.com/wp-content/epinyins.php
+/wp-includes/pomo/wp-login.php 1 http://tyrautomation.com/wp-includes/pomo/wp-login.php
+/mail.php 1 -
+/wp-info.php 4 http://tyrautomation.com/wp-info.php
+/byp.php 2 http://tyrautomation.com/byp.php
+/Wordpress/wp-content/ 4 http://tyrautomation.com/Wordpress/wp-content/
+/test/ 1 -
+/version.php 4 http://tyrautomation.com/version.php
+/wp-admin/css/colors/coffee/cloud.php 7 -
+/wp-consar.php 7 -
+/blog/index.php 4 http://tyrautomation.com/blog/index.php
+/wp-content/plugins/ubh/up.php 3 http://tyrautomation.com/wp-content/plugins/ubh/up.php
+/m.php 2 http://tyrautomation.com/m.php
+//feed/ 1 -
+/wp-admin/setup-config.php 2 -
+/wp-admin/network/wp-term.php 4 http://tyrautomation.com/wp-admin/network/wp-term.php
+/1.php 6 http://tyrautomation.com/1.php
+/a.php 3 http://tyrautomation.com/a.php
+/.well-known/pki-validation/moon.php 3 http://tyrautomation.com/.well-known/pki-validation/moon.php
+/wp-admin/network/MdFvb.php 4 http://tyrautomation.com/wp-admin/network/MdFvb.php
+/wp-includes/IXR/about.php 8 -
+//web/wp-includes/wlwmanifest.xml 7 -
+/wp-admin/js/widgets/about.php7 7 -
+//wp-includes/wlwmanifest.xml 6 -
+/updates.php 7 -
+/wp-content/json.php 4 http://tyrautomation.com/wp-content/json.php
+/ALFA_DATA/alfa_shtml/alfa_ssi.shtml 2 http://tyrautomation.com/ALFA_DATA/alfa_shtml/alfa_ssi.shtml
+/old/ 1 -
+/wp-activate.php 1 -
+//2019/wp-includes/wlwmanifest.xml 7 -
+/wp-includes/SimplePie/about.php 8 -
+/wp-content/plugins/press/wp-class.php 3 http://tyrautomation.com/wp-content/plugins/press/wp-class.php
+/.well-known/acme-challenge/radio.php 1 -
+/WSOEnigma.php 4 http://tyrautomation.com/WSOEnigma.php
+/.well-known/file.php 1 -
+/wso.php 3 http://tyrautomation.com/wso.php
+/sites/default/files/ 3 binance.com
+/content.php 3 http://tyrautomation.com/content.php
+/files/ 3 binance.com
+/modules/jmarketplace/Readme.md 1 -
+/wp-includes/install.php 1 -
+/fw.php 3 http://tyrautomation.com/fw.php
+/wp-content/gallery/about.php 8 -
+/wp-includes/blocks/about.php 7 -
+/admin/php/index.php 1 -
+/ioxi-rex4.php7 4 http://tyrautomation.com/ioxi-rex4.php7
+/wp-includes/css/buttons.css 2 http://tyrautomation.com/wp-includes/css/buttons.css
+/admin/public/js/uploadify/uploadify.css 1 -
+/manager/ 1 -
+/wp-json/wp/v2/users 1 -
+/wp-admin/css/colors/blue/admin.php 1 -
+/wp-content/classwithtostring.php 1 http://tyrautomation.com/wp-content/classwithtostring.php
+/defaul1.php 2 http://tyrautomation.com/defaul1.php
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 25 first Hits must be first (order not required for others)
+BEGIN_VISITOR 265
+195.181.243.11 18 18 120915 20240831184208
+89.47.162.206 16 16 107487 20240829202358
+94.176.239.43 14 14 94045 20240821113734
+94.176.235.106 14 14 94052 20240831080234
+89.47.161.229 12 12 80610 20240825194234
+176.223.141.62 10 10 67175 20240828052502
+212.24.107.241 10 10 67175 20240822112607
+89.47.161.179 10 10 67175 20240829124152
+89.47.161.237 10 10 67175 20240830182256
+212.24.108.42 8 8 53746 20240819005002
+195.181.242.86 8 8 53740 20240830101218
+45.129.13.34 8 8 47344 20240823130952
+89.47.163.216 6 6 40305 20240815075740
+176.223.132.213 6 6 40305 20240822225536
+109.235.67.253 6 6 40305 20240828151417
+34.222.43.233 5 10 184139 20240829032129
+54.88.179.33 5 5 115616 20240821143049
+3.141.85.21 5 10 184144 20240819105735
+194.135.80.66 4 4 26870 20240827204648
+149.56.150.47 4 4 69639 20240823093817
+176.223.130.211 4 4 26870 20240810215845
+176.223.132.156 4 4 26870 20240814012526
+212.24.99.35 4 4 26870 20240817043535
+212.24.110.22 4 4 26877 20240828232326
+91.151.95.34 4 4 23672 20240802203405
+129.226.158.26 1 1 6704 20240820050924
+199.244.88.226 1 1 6700 20240814203853
+5.133.192.192 1 1 6700 20240801103129
+209.127.109.2 0 1 25076 
+135.148.195.11 1 1 6700 20240815145127
+1.55.96.100 2 2 46240 20240812194237
+114.96.103.33 1 1 6704 20240805005648
+49.51.183.220 1 1 6707 20240805110847
+45.146.54.176 1 1 5919 20240812075529
+51.158.239.81 1 1 6700 20240825025320
+64.137.93.85 2 2 12617 20240813204432
+167.94.138.43 1 2 31776 20240801100648
+191.101.106.196 1 1 5917 20240816170144
+123.160.223.73 0 2 50152 
+167.71.181.156 1 2 31776 20240805084900
+43.155.169.133 1 1 6704 20240829074112
+182.42.110.255 1 1 6704 20240812210218
+87.236.176.33 1 1 6704 20240803195606
+95.164.159.111 0 1 5035 
+18.206.156.140 1 3 288728 20240809131709
+138.199.30.27 2 2 46240 20240802113317
+143.198.22.137 1 2 31776 20240823094120
+93.158.90.74 1 1 6700 20240812192507
+43.153.216.189 1 1 6704 20240826035605
+205.210.31.59 1 1 23120 20240807003235
+129.226.147.7 1 1 6700 20240810080311
+64.64.110.127 2 2 12617 20240812005712
+165.231.182.121 2 2 46240 20240805222514
+212.30.36.35 2 2 46240 20240804202512
+174.138.33.227 1 2 31776 20240825095753
+84.17.49.9 2 2 46240 20240824015542
+216.24.216.166 2 2 46240 20240819001243
+135.148.195.4 0 1 25076 
+5.133.192.167 1 2 31776 20240802195235
+119.91.75.59 1 1 6704 20240809025630
+199.45.154.139 1 2 31776 20240801124551
+45.130.81.46 1 1 5917 20240819004000
+43.130.7.211 2 2 13408 20240823053511
+3.227.235.26 1 1 6700 20240805044954
+203.33.203.148 1 1 6700 20240831002311
+98.159.226.51 1 1 5917 20240804133351
+124.248.67.235 1 1 6704 20240809033340
+35.94.162.218 1 1 23120 20240811112334
+185.104.248.7 2 2 23120 20240813112554
+52.53.161.52 1 1 6700 20240802140122
+45.86.202.131 2 2 46240 20240815010145
+98.159.226.48 1 1 5917 20240804133352
+46.228.199.158 1 1 6700 20240820213420
+34.68.252.169 1 1 6700 20240827132737
+123.160.223.72 1 1 6700 20240804221931
+52.203.23.91 2 4 89243 20240801154753
+66.249.65.239 1 1 5933 20240806060527
+104.247.184.214 1 1 6700 20240825004312
+64.137.89.187 2 2 12619 20240807094229
+34.45.182.138 1 1 6700 20240805112945
+94.247.172.129 1 1 6704 20240823121639
+198.235.24.203 1 1 23120 20240829223818
+43.163.8.36 1 1 6700 20240828182058
+165.232.94.97 1 2 31776 20240817102158
+43.135.129.233 2 2 13404 20240827041251
+221.229.106.25 1 1 6700 20240822165755
+43.155.160.173 1 1 6700 20240803021016
+123.60.68.42 2 2 13408 20240828205357
+43.155.136.16 1 1 6704 20240824050036
+18.191.17.63 3 8 170734 20240819101811
+52.155.123.24 1 1 757 20240819150633
+198.235.24.243 1 1 23120 20240801183937
+77.74.177.119 1 1 6707 20240823210847
+163.5.241.98 1 1 23120 20240815195245
+195.90.221.76 1 1 6700 20240827115938
+185.190.42.200 2 2 46240 20240822051805
+37.19.223.104 2 2 46240 20240830021812
+206.189.139.239 1 2 31776 20240821092505
+107.3.120.141 1 1 6700 20240831002139
+168.151.213.151 1 1 5917 20240814035516
+49.51.36.179 3 3 20108 20240811035946
+203.159.81.49 1 1 5917 20240801223507
+45.86.203.26 1 1 5919 20240825071917
+128.199.198.25 1 1 6700 20240823082732
+45.86.203.23 1 1 5917 20240815104037
+71.6.134.233 1 2 31780 20240805000140
+109.110.169.26 1 1 5917 20240820161047
+196.245.184.148 3 3 17753 20240814035517
+43.163.0.99 1 1 6704 20240801165656
+14.215.163.132 1 1 6704 20240811192021
+163.5.241.25 1 1 5917 20240805035302
+45.130.81.27 1 1 5917 20240819003959
+51.15.183.136 1 1 6700 20240812002644
+34.229.46.154 1 1 23120 20240810143259
+15.204.194.30 0 1 25076 
+104.131.184.161 1 2 31776 20240829093236
+209.127.252.2 0 1 293673 
+37.19.223.122 2 2 46240 20240820002034
+198.235.24.194 1 1 23136 20240809072400
+45.94.31.211 1 1 6700 20240801073150
+36.111.67.189 1 1 6704 20240809211859
+150.109.13.194 1 1 6700 20240804115410
+89.40.143.239 3 3 17753 20240816170145
+43.134.66.205 1 1 6700 20240814100511
+128.90.170.16 1 1 6700 20240810202529
+185.137.164.17 2 2 11838 20240821203112
+109.110.169.25 1 1 5917 20240829134627
+45.86.203.166 1 1 5917 20240811011056
+194.32.122.48 2 2 46240 20240814010113
+45.86.203.193 1 1 5917 20240811011056
+186.179.59.7 1 1 6700 20240822082602
+43.130.37.62 1 1 6700 20240817121315
+43.131.48.214 2 2 13400 20240824150150
+109.110.169.18 1 1 5917 20240829134626
+92.118.39.244 1 1 6704 20240826211937
+179.43.191.18 1 1 6700 20240810030327
+182.44.67.97 1 1 6704 20240816005919
+113.62.169.130 2 2 13404 20240822060130
+94.156.67.100 1 1 757 20240804121403
+58.49.233.126 1 1 6700 20240811065809
+195.154.184.25 1 1 5919 20240809214421
+115.164.33.208 2 2 46240 20240813080911
+142.93.221.51 1 2 31776 20240815091542
+147.185.132.96 1 1 23136 20240813050908
+182.42.111.213 1 1 6700 20240805104704
+49.51.243.156 2 2 13408 20240831061634
+93.158.90.72 1 1 6700 20240818132308
+42.83.147.34 3 3 20107 20240820141757
+35.223.16.90 1 1 6700 20240819104027
+198.235.24.73 1 1 23136 20240802170453
+64.226.119.97 1 2 31776 20240831083511
+182.42.111.156 2 2 13404 20240815004242
+15.188.49.208 1 1 6700 20240831181814
+49.51.72.76 1 1 6704 20240814184528
+185.223.234.47 1 1 5917 20240801201247
+203.159.81.22 1 1 5917 20240801223508
+5.133.192.168 1 2 31776 20240814211917
+145.220.91.19 1 1 6700 20240817072326
+192.36.109.73 1 1 6700 20240807052342
+194.26.192.182 1 1 6700 20240803070935
+159.65.207.228 1 2 31776 20240809083223
+206.168.34.48 1 2 31780 20240821052105
+43.130.3.122 3 3 20100 20240826093439
+109.110.169.31 1 1 5917 20240825071901
+5.133.192.94 1 2 31776 20240828201720
+193.186.4.213 1 1 5934 20240809172047
+58.187.30.184 2 2 46240 20240819145123
+167.71.224.111 2 2 46240 20240828222710
+20.165.234.156 1 1 6700 20240813052648
+182.43.70.143 1 1 6704 20240813220156
+60.188.57.0 1 1 6700 20240820171057
+191.102.163.230 0 1 184572 
+123.160.223.74 1 1 6700 20240801065155
+167.99.190.211 1 2 31776 20240819101305
+38.154.198.135 1 1 6700 20240822205258
+93.158.91.24 1 2 31776 20240808200009
+185.137.164.4 2 2 11836 20240818235428
+93.159.230.87 1 1 6700 20240809210715
+84.17.60.59 2 2 46240 20240822025526
+35.171.144.152 1 1 23136 20240821143049
+64.23.240.130 1 2 31776 20240824224536
+185.223.234.89 3 3 17753 20240824024905
+192.42.116.208 1 1 6700 20240802165804
+209.127.104.247 0 1 293673 
+147.185.132.66 1 1 23120 20240827141602
+163.5.241.35 1 1 5917 20240805035301
+72.14.201.213 1 1 5933 20240809171840
+157.245.215.183 1 2 31780 20240827084016
+138.122.193.44 0 1 5035 
+45.139.65.83 0 1 25076 
+45.61.48.223 1 1 23136 20240814211736
+156.239.53.89 1 1 6700 20240801015815
+196.247.213.63 3 3 17753 20240801201248
+43.159.128.68 1 1 6710 20240802160646
+45.148.10.59 1 1 6700 20240825115824
+5.188.62.140 2 2 13400 20240831014942
+135.148.195.5 1 1 6700 20240805192258
+35.93.43.10 1 1 6700 20240806052319
+87.236.176.42 1 1 6700 20240821082119
+109.110.169.21 1 1 5919 20240820161046
+49.13.6.16 1 1 6700 20240801192157
+193.29.15.252 1 1 6700 20240831171749
+198.54.134.134 2 2 13408 20240830041905
+168.151.242.124 1 1 5917 20240824024905
+93.158.91.31 1 2 31776 20240822180338
+178.254.38.45 1 1 6700 20240802022032
+94.156.66.116 1 1 6700 20240831024325
+18.236.106.162 1 1 6700 20240806052241
+43.159.128.237 1 1 6704 20240825003112
+34.134.154.125 1 1 6707 20240812125510
+157.230.238.171 1 2 31776 20240813082057
+43.131.249.153 1 1 6704 20240819045446
+13.52.238.35 1 1 6700 20240816215131
+91.92.248.131 1 1 6700 20240826035035
+54.153.26.173 1 1 6700 20240830130026
+206.168.34.215 1 2 31780 20240821205105
+18.144.3.131 1 1 6700 20240824014059
+43.155.138.79 1 1 6704 20240808215717
+109.110.169.2 1 1 5917 20240815104036
+201.141.109.9 1 25 3994300 20240815152707
+137.226.113.44 2 2 13414 20240808210339
+175.6.217.4 1 1 6700 20240819161551
+198.235.24.107 1 1 23136 20240807034900
+159.203.21.179 1 2 31776 20240827083949
+49.51.47.100 1 1 6704 20240828050957
+43.159.141.180 1 1 6700 20240829210332
+43.153.29.254 1 1 6704 20240814150750
+43.152.72.247 1 1 6700 20240817062740
+35.195.25.18 1 1 6700 20240803124422
+152.42.170.16 2 2 46240 20240811035608
+43.159.63.75 1 1 6707 20240818104314
+165.231.182.114 2 2 46240 20240804101551
+164.92.67.210 1 2 31776 20240811035107
+201.141.16.251 3 30 4660695 20240808180940
+182.42.104.32 1 1 6704 20240830101414
+125.75.66.97 1 1 6700 20240812074006
+170.106.82.193 2 2 13410 20240810194819
+181.214.173.81 2 2 46240 20240827030503
+95.164.157.19 0 1 184572 
+128.90.170.14 1 1 6700 20240816061403
+43.130.31.48 2 2 13408 20240828060638
+45.86.202.53 2 2 46240 20240823080440
+206.168.34.219 1 2 31780 20240821194444
+144.217.135.244 1 24 3969241 20240823093833
+190.123.209.81 1 1 6700 20240824054038
+195.181.242.53 4 4 26870 20240823174424
+111.7.96.157 2 5 129329 20240806225604
+111.7.96.171 2 5 129329 20240825124426
+43.133.77.230 1 1 6700 20240827145828
+87.236.176.159 0 1 25076 
+172.174.237.224 1 1 6729 20240803161518
+117.62.235.53 2 2 13408 20240817022714
+180.102.134.69 1 1 6700 20240807091640
+170.106.159.160 1 1 6704 20240831125939
+138.199.36.241 2 2 46240 20240815204431
+142.93.57.85 1 2 31776 20240801082907
+48.218.204.165 1 1 757 20240817002403
+186.179.59.178 0 1 25076 
+123.160.223.75 1 1 6700 20240821203755
+43.130.16.212 1 1 6700 20240829181836
+178.128.33.186 1 2 31780 20240813033735
+45.131.194.57 1 1 5919 20240812075529
+199.244.88.231 1 1 6700 20240828190223
+87.236.176.164 0 1 25076 
+217.160.202.182 2 2 13400 20240814191956
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 31
+20240801 25 30 330414 19
+20240802 19 20 198639 12
+20240803 9 10 85479 7
+20240804 17 18 197287 11
+20240805 16 19 213787 13
+20240806 11 14 188936 8
+20240807 14 14 125995 10
+20240808 15 43 4766319 9
+20240809 20 23 455378 16
+20240810 11 11 90235 8
+20240811 14 15 166652 11
+20240812 18 18 167631 13
+20240813 20 22 222895 13
+20240814 19 20 198635 13
+20240815 17 43 4232295 12
+20240816 17 17 160162 10
+20240817 10 11 86207 8
+20240818 9 9 58817 6
+20240819 28 39 572282 16
+20240820 14 14 125161 10
+20240821 15 21 298752 11
+20240822 17 23 738232 11
+20240823 23 47 4214388 13
+20240824 15 20 663716 10
+20240825 17 21 253485 12
+20240826 10 10 67113 7
+20240827 13 15 186590 10
+20240828 15 16 158537 11
+20240829 18 24 311278 11
+20240830 9 9 93218 6
+20240831 14 15 118954 11
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 2
+5mn-15mn 1
+0s-30s 337
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 25 first Pages must be first (order not required for others)
+BEGIN_SIDER 5
+/ 398 3643808 329 255
+/index.php 86 577238 6 80
+/.well-known/ 3 2271 3 3
+/sitemap.xml 1 231 0 0
+/css/fonts/fontawesome-webfont.woff2 1 77160 0 0
+END_SIDER
