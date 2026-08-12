@@ -35,7 +35,7 @@
 		"@context": "https://schema.org",
 		"@type": "Service",
 		"name": "Servicios de Automatización Industrial | TYR Automation",
-		"description": "Servicios de automatización industrial: tableros de control UL 508A, programación PLC Allen-Bradley y Siemens, desarrollo HMI/SCADA, modernizaciones y puesta en marcha.",
+		"description": "Servicios de automatización industrial: tableros de control, programación PLC, desarrollo HMI/SCADA, modernizaciones y puesta en marcha.",
 		"url": "https://tyrautomation.com/Services/",
 		"provider": {
 			"@type": "IndustrialBusiness",
@@ -54,12 +54,12 @@
 			"name": "México"
 		},
 		"serviceType": [
-			"Diseño y fabricación de tableros de control UL 508A",
-			"Programación de PLC Allen-Bradley y Siemens",
+			"Diseño y fabricación de tableros de control",
+			"Programación de PLC",
 			"Desarrollo HMI/SCADA",
 			"Soluciones de control llave en mano",
 			"Modernizaciones y actualizaciones de controles",
-			"Cumplimiento y pruebas UL",
+			"Cumplimiento y pruebas",
 			"Servicio en campo y puesta en marcha"
 		]
 	}

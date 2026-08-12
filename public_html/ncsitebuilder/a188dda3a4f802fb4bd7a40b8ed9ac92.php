@@ -35,7 +35,7 @@
 		"@context": "https://schema.org",
 		"@type": "ContactPage",
 		"name": "Contacto | TYR Automation",
-		"description": "Contacte a TYR Automation para cotizar su proyecto de automatización industrial.",
+		"description": "Contacte a TYR Automation para cotizar su proyecto de automatización industrial."
 		"url": "https://tyrautomation.com/Contacts/",
 		"mainEntity": {
 			"@type": "IndustrialBusiness",
